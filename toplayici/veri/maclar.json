@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-29T02:37:23.478Z",
+ "guncellendi": "2026-11-29T11:06:22.023Z",
  "surum": 1,
  "adet": 235,
  "rapor": {
@@ -21,22 +21,32 @@
   },
   "yayinAkisi": {
    "durum": "tamam",
-   "program": 1104,
-   "eslesen": 4,
+   "program": 967,
+   "eslesen": 1,
    "caprazDogrulanan": 0,
    "kaynaklar": {
-    "onbellek": true,
-    "bayat": false,
-    "yasDk": 302,
-    "sebep": "sakin-donem"
+    "digiturk": {
+     "durum": "bos",
+     "adet": 0,
+     "ornek": null
+    },
+    "tvplus": {
+     "durum": "tamam",
+     "adet": 967,
+     "ornek": {
+      "kanal": "A SPOR HD",
+      "baslik": "Uluslar Ligi Özetler",
+      "baslangic": "2026-11-29T00:00:00.000Z"
+     }
+    }
    }
   },
   "kanalOzet": {
    "toplam": 235,
    "elle": 0,
-   "yayinAkisi": 4,
+   "yayinAkisi": 1,
    "kaynak": 0,
-   "kural": 53,
+   "kural": 56,
    "yok": 178,
    "dijital": 0
   }
@@ -65,7 +75,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.572Z",
+   "guncellendi": "2026-11-29T10:52:37.424Z",
    "kaynak": "tff"
   },
   {
@@ -91,7 +101,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.573Z",
+   "guncellendi": "2026-11-29T10:52:37.424Z",
    "kaynak": "tff"
   },
   {
@@ -117,7 +127,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.573Z",
+   "guncellendi": "2026-11-29T10:52:37.424Z",
    "kaynak": "tff"
   },
   {
@@ -143,7 +153,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.635Z",
+   "guncellendi": "2026-11-29T10:52:43.745Z",
    "kaynak": "tff"
   },
   {
@@ -169,7 +179,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.745Z",
    "kaynak": "tff"
   },
   {
@@ -195,7 +205,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.745Z",
    "kaynak": "tff"
   },
   {
@@ -221,7 +231,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.746Z",
    "kaynak": "tff"
   },
   {
@@ -247,7 +257,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.827Z",
+   "guncellendi": "2026-11-29T10:52:40.203Z",
    "kaynak": "tff"
   },
   {
@@ -273,7 +283,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.573Z",
+   "guncellendi": "2026-11-29T10:52:37.424Z",
    "kaynak": "tff"
   },
   {
@@ -299,7 +309,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.615Z",
+   "guncellendi": "2026-11-29T10:52:41.182Z",
    "kaynak": "tff"
   },
   {
@@ -325,7 +335,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.482Z",
+   "guncellendi": "2026-11-29T10:52:38.016Z",
    "kaynak": "tff"
   },
   {
@@ -351,7 +361,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.482Z",
+   "guncellendi": "2026-11-29T10:52:38.016Z",
    "kaynak": "tff"
   },
   {
@@ -377,7 +387,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.573Z",
+   "guncellendi": "2026-11-29T10:52:37.425Z",
    "kaynak": "tff"
   },
   {
@@ -403,7 +413,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.573Z",
+   "guncellendi": "2026-11-29T10:52:37.425Z",
    "kaynak": "tff"
   },
   {
@@ -429,7 +439,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.574Z",
+   "guncellendi": "2026-11-29T10:52:37.425Z",
    "kaynak": "tff"
   },
   {
@@ -455,7 +465,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.615Z",
+   "guncellendi": "2026-11-29T10:52:41.182Z",
    "kaynak": "tff"
   },
   {
@@ -481,7 +491,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.182Z",
    "kaynak": "tff"
   },
   {
@@ -507,7 +517,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.016Z",
    "kaynak": "tff"
   },
   {
@@ -533,7 +543,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.182Z",
    "kaynak": "tff"
   },
   {
@@ -559,7 +569,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.182Z",
    "kaynak": "tff"
   },
   {
@@ -585,7 +595,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.746Z",
    "kaynak": "tff"
   },
   {
@@ -611,7 +621,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.746Z",
    "kaynak": "tff"
   },
   {
@@ -637,7 +647,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.016Z",
    "kaynak": "tff"
   },
   {
@@ -663,7 +673,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.636Z",
+   "guncellendi": "2026-11-29T10:52:43.746Z",
    "kaynak": "tff"
   },
   {
@@ -689,7 +699,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.637Z",
+   "guncellendi": "2026-11-29T10:52:43.746Z",
    "kaynak": "tff"
   },
   {
@@ -715,7 +725,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.637Z",
+   "guncellendi": "2026-11-29T10:52:43.747Z",
    "kaynak": "tff"
   },
   {
@@ -741,7 +751,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.016Z",
    "kaynak": "tff"
   },
   {
@@ -767,7 +777,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.017Z",
    "kaynak": "tff"
   },
   {
@@ -793,7 +803,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.827Z",
+   "guncellendi": "2026-11-29T10:52:40.203Z",
    "kaynak": "tff"
   },
   {
@@ -819,7 +829,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.827Z",
+   "guncellendi": "2026-11-29T10:52:40.204Z",
    "kaynak": "tff"
   },
   {
@@ -845,7 +855,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.183Z",
    "kaynak": "tff"
   },
   {
@@ -871,7 +881,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.017Z",
    "kaynak": "tff"
   },
   {
@@ -897,7 +907,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.483Z",
+   "guncellendi": "2026-11-29T10:52:38.017Z",
    "kaynak": "tff"
   },
   {
@@ -923,7 +933,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.827Z",
+   "guncellendi": "2026-11-29T10:52:40.204Z",
    "kaynak": "tff"
   },
   {
@@ -949,7 +959,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.827Z",
+   "guncellendi": "2026-11-29T10:52:40.204Z",
    "kaynak": "tff"
   },
   {
@@ -975,7 +985,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.574Z",
+   "guncellendi": "2026-11-29T10:52:37.425Z",
    "kaynak": "tff"
   },
   {
@@ -1001,7 +1011,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.574Z",
+   "guncellendi": "2026-11-29T10:52:37.425Z",
    "kaynak": "tff"
   },
   {
@@ -1027,7 +1037,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.183Z",
    "kaynak": "tff"
   },
   {
@@ -1053,7 +1063,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.183Z",
    "kaynak": "tff"
   },
   {
@@ -1079,7 +1089,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.828Z",
+   "guncellendi": "2026-11-29T10:52:40.204Z",
    "kaynak": "tff"
   },
   {
@@ -1105,7 +1115,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.484Z",
+   "guncellendi": "2026-11-29T10:52:38.017Z",
    "kaynak": "tff"
   },
   {
@@ -1131,7 +1141,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.828Z",
+   "guncellendi": "2026-11-29T10:52:40.204Z",
    "kaynak": "tff"
   },
   {
@@ -1157,7 +1167,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.828Z",
+   "guncellendi": "2026-11-29T10:52:40.205Z",
    "kaynak": "tff"
   },
   {
@@ -1183,7 +1193,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:52.616Z",
+   "guncellendi": "2026-11-29T10:52:41.183Z",
    "kaynak": "tff"
   },
   {
@@ -1209,7 +1219,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.409Z",
    "kaynak": "tff"
   },
   {
@@ -1235,7 +1245,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.791Z",
+   "guncellendi": "2026-11-29T10:52:41.443Z",
    "kaynak": "tff"
   },
   {
@@ -1261,7 +1271,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.594Z",
+   "guncellendi": "2026-11-29T10:52:38.376Z",
    "kaynak": "tff"
   },
   {
@@ -1287,7 +1297,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.695Z",
+   "guncellendi": "2026-11-29T10:52:42.243Z",
    "kaynak": "tff"
   },
   {
@@ -1313,7 +1323,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.409Z",
    "kaynak": "tff"
   },
   {
@@ -1339,7 +1349,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.897Z",
+   "guncellendi": "2026-11-29T10:52:39.069Z",
    "kaynak": "tff"
   },
   {
@@ -1365,7 +1375,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.594Z",
+   "guncellendi": "2026-11-29T10:52:38.376Z",
    "kaynak": "tff"
   },
   {
@@ -1391,7 +1401,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.695Z",
+   "guncellendi": "2026-11-29T10:52:42.243Z",
    "kaynak": "tff"
   },
   {
@@ -1417,7 +1427,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.243Z",
    "kaynak": "tff"
   },
   {
@@ -1443,7 +1453,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.243Z",
    "kaynak": "tff"
   },
   {
@@ -1469,7 +1479,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.897Z",
+   "guncellendi": "2026-11-29T10:52:39.069Z",
    "kaynak": "tff"
   },
   {
@@ -1495,7 +1505,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.897Z",
+   "guncellendi": "2026-11-29T10:52:39.069Z",
    "kaynak": "tff"
   },
   {
@@ -1521,7 +1531,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.897Z",
+   "guncellendi": "2026-11-29T10:52:39.069Z",
    "kaynak": "tff"
   },
   {
@@ -1547,7 +1557,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.791Z",
+   "guncellendi": "2026-11-29T10:52:41.443Z",
    "kaynak": "tff"
   },
   {
@@ -1573,7 +1583,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.594Z",
+   "guncellendi": "2026-11-29T10:52:38.377Z",
    "kaynak": "tff"
   },
   {
@@ -1599,7 +1609,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.409Z",
    "kaynak": "tff"
   },
   {
@@ -1625,7 +1635,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.443Z",
    "kaynak": "tff"
   },
   {
@@ -1651,7 +1661,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.444Z",
    "kaynak": "tff"
   },
   {
@@ -1677,7 +1687,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.377Z",
    "kaynak": "tff"
   },
   {
@@ -1703,7 +1713,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.410Z",
    "kaynak": "tff"
   },
   {
@@ -1729,7 +1739,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.410Z",
    "kaynak": "tff"
   },
   {
@@ -1755,7 +1765,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.518Z",
+   "guncellendi": "2026-11-29T10:52:44.410Z",
    "kaynak": "tff"
   },
   {
@@ -1781,7 +1791,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.898Z",
+   "guncellendi": "2026-11-29T10:52:39.069Z",
    "kaynak": "tff"
   },
   {
@@ -1807,7 +1817,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.898Z",
+   "guncellendi": "2026-11-29T10:52:39.070Z",
    "kaynak": "tff"
   },
   {
@@ -1833,7 +1843,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.898Z",
+   "guncellendi": "2026-11-29T10:52:39.070Z",
    "kaynak": "tff"
   },
   {
@@ -1859,7 +1869,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.243Z",
    "kaynak": "tff"
   },
   {
@@ -1885,7 +1895,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.244Z",
    "kaynak": "tff"
   },
   {
@@ -1911,7 +1921,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.244Z",
    "kaynak": "tff"
   },
   {
@@ -1937,7 +1947,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.519Z",
+   "guncellendi": "2026-11-29T10:52:44.410Z",
    "kaynak": "tff"
   },
   {
@@ -1963,7 +1973,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.519Z",
+   "guncellendi": "2026-11-29T10:52:44.410Z",
    "kaynak": "tff"
   },
   {
@@ -1989,7 +1999,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:55.519Z",
+   "guncellendi": "2026-11-29T10:52:44.411Z",
    "kaynak": "tff"
   },
   {
@@ -2015,7 +2025,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.898Z",
+   "guncellendi": "2026-11-29T10:52:39.070Z",
    "kaynak": "tff"
   },
   {
@@ -2041,7 +2051,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.444Z",
    "kaynak": "tff"
   },
   {
@@ -2067,7 +2077,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.444Z",
    "kaynak": "tff"
   },
   {
@@ -2093,7 +2103,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.444Z",
    "kaynak": "tff"
   },
   {
@@ -2119,7 +2129,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.377Z",
    "kaynak": "tff"
   },
   {
@@ -2145,7 +2155,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.377Z",
    "kaynak": "tff"
   },
   {
@@ -2171,7 +2181,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.377Z",
    "kaynak": "tff"
   },
   {
@@ -2197,7 +2207,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.378Z",
    "kaynak": "tff"
   },
   {
@@ -2223,7 +2233,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:45.898Z",
+   "guncellendi": "2026-11-29T10:52:39.070Z",
    "kaynak": "tff"
   },
   {
@@ -2249,7 +2259,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.792Z",
+   "guncellendi": "2026-11-29T10:52:41.444Z",
    "kaynak": "tff"
   },
   {
@@ -2275,7 +2285,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:50.595Z",
+   "guncellendi": "2026-11-29T10:52:38.378Z",
    "kaynak": "tff"
   },
   {
@@ -2301,7 +2311,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.696Z",
+   "guncellendi": "2026-11-29T10:52:42.244Z",
    "kaynak": "tff"
   },
   {
@@ -2327,7 +2337,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:53.697Z",
+   "guncellendi": "2026-11-29T10:52:42.244Z",
    "kaynak": "tff"
   },
   {
@@ -2353,7 +2363,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.513Z",
+   "guncellendi": "2026-11-29T10:52:43.560Z",
    "kaynak": "tff"
   },
   {
@@ -2381,7 +2391,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.334Z",
    "kaynak": "tff"
   },
   {
@@ -2409,7 +2419,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.335Z",
    "kaynak": "tff"
   },
   {
@@ -2438,7 +2448,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.275Z",
+   "guncellendi": "2026-11-29T10:52:33.985Z",
    "kaynak": "tff"
   },
   {
@@ -2467,7 +2477,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.275Z",
+   "guncellendi": "2026-11-29T10:52:33.985Z",
    "kaynak": "tff"
   },
   {
@@ -2493,7 +2503,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.927Z",
+   "guncellendi": "2026-11-29T10:52:37.874Z",
    "kaynak": "tff"
   },
   {
@@ -2519,7 +2529,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.874Z",
    "kaynak": "tff"
   },
   {
@@ -2545,7 +2555,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.874Z",
    "kaynak": "tff"
   },
   {
@@ -2571,7 +2581,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.711Z",
+   "guncellendi": "2026-11-29T10:52:39.927Z",
    "kaynak": "tff"
   },
   {
@@ -2597,7 +2607,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.928Z",
    "kaynak": "tff"
   },
   {
@@ -2623,7 +2633,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.928Z",
    "kaynak": "tff"
   },
   {
@@ -2649,7 +2659,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.426Z",
+   "guncellendi": "2026-11-29T10:52:37.245Z",
    "kaynak": "tff"
   },
   {
@@ -2675,7 +2685,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.426Z",
+   "guncellendi": "2026-11-29T10:52:37.245Z",
    "kaynak": "tff"
   },
   {
@@ -2701,7 +2711,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.743Z",
+   "guncellendi": "2026-11-29T10:52:40.078Z",
    "kaynak": "tff"
   },
   {
@@ -2727,7 +2737,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.561Z",
    "kaynak": "tff"
   },
   {
@@ -2753,7 +2763,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.561Z",
    "kaynak": "tff"
   },
   {
@@ -2773,15 +2783,16 @@
    "skorEv": 1,
    "skorDep": 4,
    "kanallar": [
-    "TRT SPOR HD"
+    "beIN Sports",
+    "TRT Spor"
    ],
-   "kanalKaynak": "yayin-akisi",
-   "kanalGuven": 100,
-   "kanalDogrulayan": 1,
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.275Z",
+   "guncellendi": "2026-11-29T10:52:33.985Z",
    "kaynak": "tff"
   },
   {
@@ -2810,7 +2821,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.275Z",
+   "guncellendi": "2026-11-29T10:52:33.986Z",
    "kaynak": "tff"
   },
   {
@@ -2836,7 +2847,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.875Z",
    "kaynak": "tff"
   },
   {
@@ -2862,7 +2873,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.426Z",
+   "guncellendi": "2026-11-29T10:52:37.245Z",
    "kaynak": "tff"
   },
   {
@@ -2888,7 +2899,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.426Z",
+   "guncellendi": "2026-11-29T10:52:37.245Z",
    "kaynak": "tff"
   },
   {
@@ -2914,7 +2925,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.426Z",
+   "guncellendi": "2026-11-29T10:52:37.245Z",
    "kaynak": "tff"
   },
   {
@@ -2940,7 +2951,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.875Z",
    "kaynak": "tff"
   },
   {
@@ -2966,7 +2977,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.078Z",
    "kaynak": "tff"
   },
   {
@@ -2992,7 +3003,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.561Z",
    "kaynak": "tff"
   },
   {
@@ -3020,7 +3031,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.335Z",
    "kaynak": "tff"
   },
   {
@@ -3040,15 +3051,16 @@
    "skorEv": 1,
    "skorDep": 1,
    "kanallar": [
-    "TRT SPOR HD"
+    "beIN Sports",
+    "TRT Spor"
    ],
-   "kanalKaynak": "yayin-akisi",
-   "kanalGuven": 100,
-   "kanalDogrulayan": 1,
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.275Z",
+   "guncellendi": "2026-11-29T10:52:33.986Z",
    "kaynak": "tff"
   },
   {
@@ -3076,7 +3088,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.335Z",
    "kaynak": "tff"
   },
   {
@@ -3096,15 +3108,16 @@
    "skorEv": 3,
    "skorDep": 0,
    "kanallar": [
-    "TRT SPOR HD"
+    "beIN Sports",
+    "TRT Spor"
    ],
-   "kanalKaynak": "yayin-akisi",
-   "kanalGuven": 100,
-   "kanalDogrulayan": 1,
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.276Z",
+   "guncellendi": "2026-11-29T10:52:33.986Z",
    "kaynak": "tff"
   },
   {
@@ -3130,7 +3143,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.078Z",
    "kaynak": "tff"
   },
   {
@@ -3156,7 +3169,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.875Z",
    "kaynak": "tff"
   },
   {
@@ -3182,7 +3195,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.928Z",
+   "guncellendi": "2026-11-29T10:52:37.875Z",
    "kaynak": "tff"
   },
   {
@@ -3208,7 +3221,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.929Z",
+   "guncellendi": "2026-11-29T10:52:37.875Z",
    "kaynak": "tff"
   },
   {
@@ -3234,7 +3247,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.928Z",
    "kaynak": "tff"
   },
   {
@@ -3260,7 +3273,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.928Z",
    "kaynak": "tff"
   },
   {
@@ -3286,7 +3299,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.928Z",
    "kaynak": "tff"
   },
   {
@@ -3312,7 +3325,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.427Z",
+   "guncellendi": "2026-11-29T10:52:37.246Z",
    "kaynak": "tff"
   },
   {
@@ -3338,7 +3351,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.427Z",
+   "guncellendi": "2026-11-29T10:52:37.246Z",
    "kaynak": "tff"
   },
   {
@@ -3364,7 +3377,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.078Z",
    "kaynak": "tff"
   },
   {
@@ -3390,7 +3403,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.079Z",
    "kaynak": "tff"
   },
   {
@@ -3416,7 +3429,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.561Z",
    "kaynak": "tff"
   },
   {
@@ -3442,7 +3455,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.561Z",
    "kaynak": "tff"
   },
   {
@@ -3468,7 +3481,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.514Z",
+   "guncellendi": "2026-11-29T10:52:43.562Z",
    "kaynak": "tff"
   },
   {
@@ -3494,7 +3507,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:54.515Z",
+   "guncellendi": "2026-11-29T10:52:43.562Z",
    "kaynak": "tff"
   },
   {
@@ -3510,9 +3523,9 @@
    "mekan": "",
    "sehir": "",
    "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
+   "durum": "canli",
+   "skorEv": 17,
+   "skorDep": 16,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3520,7 +3533,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -3536,9 +3549,9 @@
    "mekan": "",
    "sehir": "",
    "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
+   "durum": "canli",
+   "skorEv": 13,
+   "skorDep": 12,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3546,7 +3559,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -3562,9 +3575,9 @@
    "mekan": "",
    "sehir": "",
    "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
+   "durum": "canli",
+   "skorEv": 15,
+   "skorDep": 12,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3572,7 +3585,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -3588,9 +3601,9 @@
    "mekan": "",
    "sehir": "",
    "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
+   "durum": "canli",
+   "skorEv": 19,
+   "skorDep": 20,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3598,7 +3611,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -3626,7 +3639,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.335Z",
    "kaynak": "tff"
   },
   {
@@ -3654,7 +3667,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.276Z",
+   "guncellendi": "2026-11-29T10:52:33.986Z",
    "kaynak": "tff"
   },
   {
@@ -3680,7 +3693,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -3706,7 +3719,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:44.929Z",
+   "guncellendi": "2026-11-29T10:52:37.876Z",
    "kaynak": "tff"
   },
   {
@@ -3732,7 +3745,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.712Z",
+   "guncellendi": "2026-11-29T10:52:39.929Z",
    "kaynak": "tff"
   },
   {
@@ -3758,7 +3771,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.427Z",
+   "guncellendi": "2026-11-29T10:52:37.246Z",
    "kaynak": "tff"
   },
   {
@@ -3784,7 +3797,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:47.427Z",
+   "guncellendi": "2026-11-29T10:52:37.246Z",
    "kaynak": "tff"
   },
   {
@@ -3810,7 +3823,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.079Z",
    "kaynak": "tff"
   },
   {
@@ -3836,7 +3849,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.079Z",
    "kaynak": "tff"
   },
   {
@@ -3862,7 +3875,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.744Z",
+   "guncellendi": "2026-11-29T10:52:40.079Z",
    "kaynak": "tff"
   },
   {
@@ -3888,7 +3901,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -3914,7 +3927,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:46.713Z",
+   "guncellendi": "2026-11-29T10:52:39.929Z",
    "kaynak": "tff"
   },
   {
@@ -3940,7 +3953,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:51.745Z",
+   "guncellendi": "2026-11-29T10:52:40.079Z",
    "kaynak": "tff"
   },
   {
@@ -3968,7 +3981,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.985Z",
+   "guncellendi": "2026-11-29T10:52:34.336Z",
    "kaynak": "tff"
   },
   {
@@ -3997,7 +4010,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.276Z",
+   "guncellendi": "2026-11-29T10:52:33.987Z",
    "kaynak": "tff"
   },
   {
@@ -4026,7 +4039,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.276Z",
+   "guncellendi": "2026-11-29T10:52:33.987Z",
    "kaynak": "tff"
   },
   {
@@ -4052,7 +4065,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -4078,7 +4091,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4106,7 +4119,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.986Z",
+   "guncellendi": "2026-11-29T10:52:34.336Z",
    "kaynak": "tff"
   },
   {
@@ -4135,7 +4148,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.276Z",
+   "guncellendi": "2026-11-29T10:52:33.987Z",
    "kaynak": "tff"
   },
   {
@@ -4163,7 +4176,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.986Z",
+   "guncellendi": "2026-11-29T10:52:34.336Z",
    "kaynak": "tff"
   },
   {
@@ -4191,7 +4204,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.986Z",
+   "guncellendi": "2026-11-29T10:52:34.336Z",
    "kaynak": "tff"
   },
   {
@@ -4217,7 +4230,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -4243,7 +4256,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -4271,7 +4284,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.997Z",
+   "guncellendi": "2026-11-29T10:52:34.399Z",
    "kaynak": "tff"
   },
   {
@@ -4297,7 +4310,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4325,7 +4338,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.997Z",
+   "guncellendi": "2026-11-29T10:52:34.399Z",
    "kaynak": "tff"
   },
   {
@@ -4351,7 +4364,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4377,7 +4390,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4403,7 +4416,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4429,7 +4442,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4455,7 +4468,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -4481,7 +4494,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4507,7 +4520,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4533,7 +4546,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4559,7 +4572,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4587,7 +4600,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.997Z",
+   "guncellendi": "2026-11-29T10:52:34.399Z",
    "kaynak": "tff"
   },
   {
@@ -4616,7 +4629,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.289Z",
+   "guncellendi": "2026-11-29T10:52:34.044Z",
    "kaynak": "tff"
   },
   {
@@ -4642,7 +4655,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4668,7 +4681,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.594Z",
    "kaynak": "thf"
   },
   {
@@ -4696,7 +4709,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.997Z",
+   "guncellendi": "2026-11-29T10:52:34.399Z",
    "kaynak": "tff"
   },
   {
@@ -4725,7 +4738,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.045Z",
    "kaynak": "tff"
   },
   {
@@ -4751,7 +4764,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:37:19.490Z",
+   "guncellendi": "2026-11-29T11:01:41.593Z",
    "kaynak": "thf"
   },
   {
@@ -4779,7 +4792,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.998Z",
+   "guncellendi": "2026-11-29T10:52:34.400Z",
    "kaynak": "tff"
   },
   {
@@ -4808,7 +4821,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.045Z",
    "kaynak": "tff"
   },
   {
@@ -4837,7 +4850,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.045Z",
    "kaynak": "tff"
   },
   {
@@ -4865,7 +4878,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.998Z",
+   "guncellendi": "2026-11-29T10:52:34.400Z",
    "kaynak": "tff"
   },
   {
@@ -4893,7 +4906,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.998Z",
+   "guncellendi": "2026-11-29T10:52:34.400Z",
    "kaynak": "tff"
   },
   {
@@ -4922,7 +4935,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.045Z",
    "kaynak": "tff"
   },
   {
@@ -4950,7 +4963,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.998Z",
+   "guncellendi": "2026-11-29T10:52:34.400Z",
    "kaynak": "tff"
   },
   {
@@ -4979,7 +4992,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.046Z",
    "kaynak": "tff"
   },
   {
@@ -5008,7 +5021,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.290Z",
+   "guncellendi": "2026-11-29T10:52:34.046Z",
    "kaynak": "tff"
   },
   {
@@ -5037,7 +5050,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.291Z",
+   "guncellendi": "2026-11-29T10:52:34.046Z",
    "kaynak": "tff"
   },
   {
@@ -5065,7 +5078,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.998Z",
+   "guncellendi": "2026-11-29T10:52:34.400Z",
    "kaynak": "tff"
   },
   {
@@ -5094,7 +5107,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.291Z",
+   "guncellendi": "2026-11-29T10:52:34.046Z",
    "kaynak": "tff"
   },
   {
@@ -5123,7 +5136,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:41.291Z",
+   "guncellendi": "2026-11-29T10:52:34.047Z",
    "kaynak": "tff"
   },
   {
@@ -5149,7 +5162,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.191Z",
+   "guncellendi": "2026-11-29T10:52:46.453Z",
    "kaynak": "tff"
   },
   {
@@ -5175,7 +5188,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.191Z",
+   "guncellendi": "2026-11-29T10:52:46.453Z",
    "kaynak": "tff"
   },
   {
@@ -5201,7 +5214,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.191Z",
+   "guncellendi": "2026-11-29T10:52:46.453Z",
    "kaynak": "tff"
   },
   {
@@ -5227,7 +5240,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.192Z",
+   "guncellendi": "2026-11-29T10:52:46.453Z",
    "kaynak": "tff"
   },
   {
@@ -5253,7 +5266,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.192Z",
+   "guncellendi": "2026-11-29T10:52:46.454Z",
    "kaynak": "tff"
   },
   {
@@ -5279,7 +5292,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.192Z",
+   "guncellendi": "2026-11-29T10:52:46.454Z",
    "kaynak": "tff"
   },
   {
@@ -5305,7 +5318,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.192Z",
+   "guncellendi": "2026-11-29T10:52:46.454Z",
    "kaynak": "tff"
   },
   {
@@ -5331,7 +5344,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.192Z",
+   "guncellendi": "2026-11-29T10:52:46.454Z",
    "kaynak": "tff"
   },
   {
@@ -5359,7 +5372,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.858Z",
    "kaynak": "tff"
   },
   {
@@ -5388,7 +5401,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.156Z",
+   "guncellendi": "2026-11-29T10:52:35.721Z",
    "kaynak": "tff"
   },
   {
@@ -5416,7 +5429,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.858Z",
    "kaynak": "tff"
   },
   {
@@ -5445,7 +5458,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.156Z",
+   "guncellendi": "2026-11-29T10:52:35.721Z",
    "kaynak": "tff"
   },
   {
@@ -5474,7 +5487,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.156Z",
+   "guncellendi": "2026-11-29T10:52:35.721Z",
    "kaynak": "tff"
   },
   {
@@ -5502,7 +5515,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.858Z",
    "kaynak": "tff"
   },
   {
@@ -5531,7 +5544,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.722Z",
    "kaynak": "tff"
   },
   {
@@ -5559,7 +5572,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.858Z",
    "kaynak": "tff"
   },
   {
@@ -5588,7 +5601,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.722Z",
    "kaynak": "tff"
   },
   {
@@ -5614,7 +5627,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.204Z",
+   "guncellendi": "2026-11-29T10:52:46.512Z",
    "kaynak": "tff"
   },
   {
@@ -5640,7 +5653,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.204Z",
+   "guncellendi": "2026-11-29T10:52:46.512Z",
    "kaynak": "tff"
   },
   {
@@ -5666,7 +5679,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.204Z",
+   "guncellendi": "2026-11-29T10:52:46.513Z",
    "kaynak": "tff"
   },
   {
@@ -5692,7 +5705,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.205Z",
+   "guncellendi": "2026-11-29T10:52:46.513Z",
    "kaynak": "tff"
   },
   {
@@ -5718,7 +5731,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.205Z",
+   "guncellendi": "2026-11-29T10:52:46.513Z",
    "kaynak": "tff"
   },
   {
@@ -5744,7 +5757,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.205Z",
+   "guncellendi": "2026-11-29T10:52:46.513Z",
    "kaynak": "tff"
   },
   {
@@ -5770,7 +5783,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.205Z",
+   "guncellendi": "2026-11-29T10:52:46.513Z",
    "kaynak": "tff"
   },
   {
@@ -5796,7 +5809,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.205Z",
+   "guncellendi": "2026-11-29T10:52:46.514Z",
    "kaynak": "tff"
   },
   {
@@ -5824,7 +5837,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.858Z",
    "kaynak": "tff"
   },
   {
@@ -5853,7 +5866,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.722Z",
    "kaynak": "tff"
   },
   {
@@ -5882,7 +5895,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.723Z",
    "kaynak": "tff"
   },
   {
@@ -5910,7 +5923,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.455Z",
+   "guncellendi": "2026-11-29T10:52:34.859Z",
    "kaynak": "tff"
   },
   {
@@ -5938,7 +5951,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.456Z",
+   "guncellendi": "2026-11-29T10:52:34.859Z",
    "kaynak": "tff"
   },
   {
@@ -5967,7 +5980,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.723Z",
    "kaynak": "tff"
   },
   {
@@ -5995,7 +6008,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.456Z",
+   "guncellendi": "2026-11-29T10:52:34.859Z",
    "kaynak": "tff"
   },
   {
@@ -6024,7 +6037,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.157Z",
+   "guncellendi": "2026-11-29T10:52:35.723Z",
    "kaynak": "tff"
   },
   {
@@ -6052,7 +6065,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:43.456Z",
+   "guncellendi": "2026-11-29T10:52:34.859Z",
    "kaynak": "tff"
   },
   {
@@ -6081,7 +6094,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:42.158Z",
+   "guncellendi": "2026-11-29T10:52:35.724Z",
    "kaynak": "tff"
   },
   {
@@ -6107,7 +6120,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.772Z",
+   "guncellendi": "2026-11-29T10:52:47.183Z",
    "kaynak": "tff"
   },
   {
@@ -6133,7 +6146,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.183Z",
    "kaynak": "tff"
   },
   {
@@ -6159,7 +6172,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.184Z",
    "kaynak": "tff"
   },
   {
@@ -6185,7 +6198,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.184Z",
    "kaynak": "tff"
   },
   {
@@ -6211,7 +6224,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.184Z",
    "kaynak": "tff"
   },
   {
@@ -6237,7 +6250,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.184Z",
    "kaynak": "tff"
   },
   {
@@ -6263,7 +6276,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.773Z",
+   "guncellendi": "2026-11-29T10:52:47.184Z",
    "kaynak": "tff"
   },
   {
@@ -6289,7 +6302,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-11-29T02:27:57.774Z",
+   "guncellendi": "2026-11-29T10:52:47.185Z",
    "kaynak": "tff"
   }
  ]
