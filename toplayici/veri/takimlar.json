@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-11-30T10:29:11.345Z",
+ "guncellendi": "2026-11-30T23:45:10.909Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 308,
+ "takimSayisi": 311,
  "branslar": [
   {
    "k": "basketbol",
@@ -408,6 +408,8 @@
       "giresunspor",
       "goztepediyetkapimagelsin",
       "guneysuspor",
+      "ispanya",
+      "istanbulgenclik",
       "izmirbsb",
       "kapadokyaanadoluatletizm",
       "karatekinidmanyurdu",
@@ -420,6 +422,7 @@
       "pazarataturkanadolulisesi",
       "salihlibelediyesi",
       "sherininebolu",
+      "sportoto",
       "tedpolatlikoleji",
       "trabzonbbsk",
       "trabzonbuyuksehirbel",
@@ -3194,24 +3197,6 @@
     "basketbol:tbf-KBBL"
    ]
   },
-  "karademirgrupkayserikadin": {
-   "ad": "Karademir Grup Kayseri Kadın",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:1000"
-   ]
-  },
-  "artidegervanspor": {
-   "ad": "Artı Değer Van Spor",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:142"
-   ]
-  },
   "buyukcekmecegucufkspor": {
    "ad": "Büyükçekmece Gücü Fk Spor",
    "branslar": [
@@ -3598,6 +3583,55 @@
     "sehir": "İstanbul",
     "stat": "Beşiktaş Stadyumu"
    }
+  },
+  "istanbulgenclik": {
+   "ad": "İstanbul Gençlik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 2024,
+    "sehir": "İstanbul"
+   }
+  },
+  "sportoto": {
+   "ad": "Spor Toto",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "ispanya": {
+   "ad": "İspanya",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "artidegervanspor": {
+   "ad": "Artı Değer Van Spor",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:142"
+   ]
+  },
+  "karademirgrupkayserikadin": {
+   "ad": "Karademir Grup Kayseri Kadın",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:1000"
+   ]
   }
  }
 }
