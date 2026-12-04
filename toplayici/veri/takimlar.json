@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-12-03T13:25:36.564Z",
+ "guncellendi": "2026-12-04T08:30:38.914Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 309,
+ "takimSayisi": 308,
  "branslar": [
   {
    "k": "basketbol",
@@ -429,7 +429,6 @@
       "turkiye",
       "vakfikebiratletik",
       "yesilay",
-      "yunanistan",
       "zonguldakgencliksporilmud"
      ]
     }
@@ -3204,24 +3203,6 @@
     "futbol:971-01"
    ]
   },
-  "turkiye": {
-   "ad": "Türkiye",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "yunanistan": {
-   "ad": "Yunanistan",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "besiktasjimnastik": {
    "ad": "Beşiktaş Jimnastik",
    "branslar": [
@@ -3444,6 +3425,15 @@
   },
   "danimarka": {
    "ad": "Danimarka",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "turkiye": {
+   "ad": "Türkiye",
    "branslar": [
     "hentbol"
    ],
