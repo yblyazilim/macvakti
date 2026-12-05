@@ -1,3 +1,32 @@
 {
- "bekleyen": []
+ "bekleyen": [
+  {
+   "macId": "futbol:tff:SL:20261205başakşehirfenerbahçe",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_198",
+    "takim_başakşehir",
+    "takim_fenerbahçe"
+   ],
+   "baslik": "Bitti: Başakşehir 2-2 Fenerbahçe",
+   "govde": "Süper Lig · 14. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-05T22:58:53.418Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261205istanbulsporümraniyespor",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_istanbulspor",
+    "takim_ümraniyespor"
+   ],
+   "baslik": "İstanbulspor 1-0 Ümraniyespor · Maç sona erdi",
+   "govde": "1. Lig · 17. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-05T22:58:53.418Z"
+  }
+ ]
 }

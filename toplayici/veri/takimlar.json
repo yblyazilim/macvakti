@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-05T16:30:55.079Z",
+ "guncellendi": "2026-12-05T22:59:10.547Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 306,
@@ -392,14 +392,14 @@
      "ad": "Diğer",
      "takimlar": [
       "1954hendek",
-      "adrenalinrekor",
+      "1955batmanbelediyesi",
       "ankaradsi",
       "aydinptt",
       "besiktasjimnastik",
       "besiktasjk",
       "beykozbelediyesi",
       "candarbey",
-      "danimarka",
+      "diyarbakirbbsk",
       "erzurumgenclikvesporilmud",
       "eskisehirbuyuksehir",
       "giresunspor",
@@ -410,24 +410,24 @@
       "izmirbsb",
       "kapadokyaanadoluatletizm",
       "karatekinidmanyurdu",
-      "kocaeligenclikvesporilmudurlugu",
       "konyagsim",
-      "koycegizbelediyesi",
+      "marmarapendikhentbol",
       "mihaliccikbelediyesi",
       "niluferbelediyesi",
+      "ordugsim",
       "ozelidarekoroglu",
-      "pazarataturkanadolulisesi",
-      "salihlibelediyesi",
+      "saricambelediyesi",
       "sherininebolu",
+      "sivasioi",
       "sportoto",
+      "tasovabelediyesi",
       "tedpolatlikoleji",
       "trabzonbbsk",
       "trabzonbuyuksehirbel",
       "turangrupirmak",
       "turkiye",
       "vakfikebiratletik",
-      "yesilay",
-      "zonguldakgencliksporilmud"
+      "vanbuyuksehirbld"
      ]
     }
    ]
@@ -3192,203 +3192,6 @@
     "basketbol:tbf-KBBL"
    ]
   },
-  "vakfikebiratletik": {
-   "ad": "Vakfıkebir Atletik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "trabzonbbsk": {
-   "ad": "Trabzon Bbsk",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "koycegizbelediyesi": {
-   "ad": "Köyceğiz Belediyesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "salihlibelediyesi": {
-   "ad": "Salihli Belediyesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1987,
-    "sehir": "Manisa"
-   }
-  },
-  "yesilay": {
-   "ad": "Yeşilay",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "adrenalinrekor": {
-   "ad": "Adrenalin Rekor",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "kocaeligenclikvesporilmudurlugu": {
-   "ad": "Kocaeli Gençlik Ve Spor İl Müdürlüğü",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "eskisehirbuyuksehir": {
-   "ad": "Eskişehir Büyükşehir",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "beykozbelediyesi": {
-   "ad": "Beykoz Belediyesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "guneysuspor": {
-   "ad": "Güneysuspor",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "pazarataturkanadolulisesi": {
-   "ad": "Pazar Atatürk Anadolu Lisesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "erzurumgenclikvesporilmud": {
-   "ad": "Erzurum Gençlik Ve Spor İl Müd.",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "candarbey": {
-   "ad": "Candarbey",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "tedpolatlikoleji": {
-   "ad": "Ted Polatlı Koleji",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "karatekinidmanyurdu": {
-   "ad": "Karatekin İdman Yurdu",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "ankaradsi": {
-   "ad": "Ankara Dsi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1960,
-    "sehir": "Ankara"
-   }
-  },
-  "konyagsim": {
-   "ad": "Konya Gsim",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "kapadokyaanadoluatletizm": {
-   "ad": "Kapadokya Anadolu Atletizm",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "zonguldakgencliksporilmud": {
-   "ad": "Zonguldak Gençlik Spor İl Müd.",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "danimarka": {
-   "ad": "Danimarka",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "turkiye": {
-   "ad": "Türkiye",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "sherininebolu": {
    "ad": "Sherin İnebolu",
    "branslar": [
@@ -3542,6 +3345,15 @@
     "hentbol:diger"
    ]
   },
+  "turkiye": {
+   "ad": "Türkiye",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
   "ispanya": {
    "ad": "İspanya",
    "branslar": [
@@ -3569,6 +3381,15 @@
     "futbol:1000"
    ]
   },
+  "guneysuspor": {
+   "ad": "Güneysuspor",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
   "besiktasjimnastik": {
    "ad": "Beşiktaş Jimnastik",
    "branslar": [
@@ -3582,6 +3403,181 @@
     "sehir": "İstanbul",
     "stat": "Beşiktaş Stadyumu"
    }
+  },
+  "1955batmanbelediyesi": {
+   "ad": "1955 Batman Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "sivasioi": {
+   "ad": "Sivas İöi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "ordugsim": {
+   "ad": "Ordu Gsim",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "tasovabelediyesi": {
+   "ad": "Taşova Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "saricambelediyesi": {
+   "ad": "Sarıçam Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "diyarbakirbbsk": {
+   "ad": "Diyarbakır Bbsk",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "trabzonbbsk": {
+   "ad": "Trabzon Bbsk",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "vanbuyuksehirbld": {
+   "ad": "Van Büyükşehir Bld",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "eskisehirbuyuksehir": {
+   "ad": "Eskişehir Büyükşehir",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "beykozbelediyesi": {
+   "ad": "Beykoz Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "erzurumgenclikvesporilmud": {
+   "ad": "Erzurum Gençlik Ve Spor İl Müd.",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "vakfikebiratletik": {
+   "ad": "Vakfıkebir Atletik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "kapadokyaanadoluatletizm": {
+   "ad": "Kapadokya Anadolu Atletizm",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "karatekinidmanyurdu": {
+   "ad": "Karatekin İdman Yurdu",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "marmarapendikhentbol": {
+   "ad": "Marmara Pendik Hentbol",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "tedpolatlikoleji": {
+   "ad": "Ted Polatlı Koleji",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "konyagsim": {
+   "ad": "Konya Gsim",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "ankaradsi": {
+   "ad": "Ankara Dsi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 1960,
+    "sehir": "Ankara"
+   }
+  },
+  "candarbey": {
+   "ad": "Candarbey",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
   }
  }
 }
