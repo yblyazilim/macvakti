@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-12-04T17:28:15.129Z",
+ "guncellendi": "2026-12-05T00:06:53.050Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 308,
+ "takimSayisi": 306,
  "branslar": [
   {
    "k": "basketbol",
@@ -392,14 +392,12 @@
      "ad": "Diğer",
      "takimlar": [
       "1954hendek",
-      "adiyamangenclik",
       "adrenalinrekor",
       "ankaradsi",
       "aydinptt",
       "besiktasjimnastik",
       "besiktasjk",
       "beykozbelediyesi",
-      "bingolyukselengenclik",
       "candarbey",
       "danimarka",
       "erzurumgenclikvesporilmud",
@@ -3203,29 +3201,6 @@
     "futbol:971-01"
    ]
   },
-  "besiktasjimnastik": {
-   "ad": "Beşiktaş Jimnastik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1903,
-    "sehir": "İstanbul",
-    "stat": "Beşiktaş Stadyumu"
-   }
-  },
-  "niluferbelediyesi": {
-   "ad": "Nilüfer Belediyesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "vakfikebiratletik": {
    "ad": "Vakfıkebir Atletik",
    "branslar": [
@@ -3277,24 +3252,6 @@
   },
   "adrenalinrekor": {
    "ad": "Adrenalin Rekor",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "bingolyukselengenclik": {
-   "ad": "Bingöl Yükselen Gençlik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "adiyamangenclik": {
-   "ad": "Adıyaman Gençlik",
    "branslar": [
     "hentbol"
    ],
@@ -3508,6 +3465,15 @@
     "hentbol:diger"
    ]
   },
+  "niluferbelediyesi": {
+   "ad": "Nilüfer Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
   "goztepediyetkapimagelsin": {
    "ad": "Göztepe Diyet Kapıma Gelsin",
    "branslar": [
@@ -3602,6 +3568,20 @@
    "ligler": [
     "futbol:1000"
    ]
+  },
+  "besiktasjimnastik": {
+   "ad": "Beşiktaş Jimnastik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 1903,
+    "sehir": "İstanbul",
+    "stat": "Beşiktaş Stadyumu"
+   }
   }
  }
 }

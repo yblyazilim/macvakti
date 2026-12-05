@@ -1,3 +1,58 @@
 {
- "bekleyen": []
+ "bekleyen": [
+  {
+   "macId": "futbol:tff:SL:20261204galatasarayrizespor",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_198",
+    "takim_galatasaray",
+    "takim_rizespor"
+   ],
+   "baslik": "Sona erdi: Galatasaray 3-2 Rizespor",
+   "govde": "Süper Lig · 14. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-05T00:06:43.185Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261207ığdırsivasspor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_ığdır",
+    "takim_sivasspor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Iğdır - Sivasspor karşılaşması TRT SPOR HD ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-05T00:06:43.185Z"
+  },
+  {
+   "macId": "hentbol:thf:3044",
+   "tip": "kanal",
+   "konular": [
+    "brans_hentbol",
+    "takim_türkiye",
+    "takim_ispanya"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Türkiye - İspanya karşılaşması TRT SPOR YILDIZ ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-05T00:06:43.185Z"
+  },
+  {
+   "macId": "hentbol:thf:3119",
+   "tip": "kanal",
+   "konular": [
+    "brans_hentbol",
+    "takim_istanbulgençlik",
+    "takim_sportoto"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "İstanbul Gençlik - Spor Toto karşılaşması TRT SPOR YILDIZ ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-05T00:06:43.185Z"
+  }
+ ]
 }
