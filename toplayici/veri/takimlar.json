@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-12-07T12:02:44.553Z",
+ "guncellendi": "2026-12-08T01:27:37.857Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 311,
+ "takimSayisi": 309,
  "branslar": [
   {
    "k": "basketbol",
@@ -408,7 +408,6 @@
       "giresunspor",
       "goztepediyetkapimagelsin",
       "guneysuspor",
-      "ispanya",
       "istanbulgenclik",
       "kapadokyaanadoluatletizm",
       "karatekinidmanyurdu",
@@ -430,7 +429,6 @@
       "trabzonbbsk",
       "trabzonbuyuksehirbel",
       "turangrupirmak",
-      "turkiye",
       "vakfikebiratletik",
       "vanbuyuksehirbld"
      ]
@@ -3202,15 +3200,6 @@
     "basketbol:tbf-KBBL"
    ]
   },
-  "karademirgrupkayserikadin": {
-   "ad": "Karademir Grup Kayseri Kadın",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:1000"
-   ]
-  },
   "buyukcekmecegucufkspor": {
    "ad": "Büyükçekmece Gücü Fk Spor",
    "branslar": [
@@ -3220,46 +3209,6 @@
     "futbol:971-01"
    ]
   },
-  "istanbulgenclik": {
-   "ad": "İstanbul Gençlik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 2024,
-    "sehir": "İstanbul"
-   }
-  },
-  "sportoto": {
-   "ad": "Spor Toto",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "turkiye": {
-   "ad": "Türkiye",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "ispanya": {
-   "ad": "İspanya",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "artidegervanspor": {
    "ad": "Artı Değer Van Spor",
    "branslar": [
@@ -3267,6 +3216,15 @@
    ],
    "ligler": [
     "futbol:142"
+   ]
+  },
+  "karademirgrupkayserikadin": {
+   "ad": "Karademir Grup Kayseri Kadın",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:1000"
    ]
   },
   "guneysuspor": {
@@ -3495,6 +3453,19 @@
     "hentbol:diger"
    ]
   },
+  "istanbulgenclik": {
+   "ad": "İstanbul Gençlik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 2024,
+    "sehir": "İstanbul"
+   }
+  },
   "turangrupirmak": {
    "ad": "Turan Grup Irmak",
    "branslar": [
@@ -3596,6 +3567,15 @@
   },
   "trabzonbuyuksehirbel": {
    "ad": "Trabzon Büyükşehir Bel.",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "sportoto": {
+   "ad": "Spor Toto",
    "branslar": [
     "hentbol"
    ],
