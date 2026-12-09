@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-09T08:04:40.014Z",
+ "guncellendi": "2026-12-09T23:21:24.979Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 309,
@@ -3227,29 +3227,6 @@
     "futbol:1000"
    ]
   },
-  "guneysuspor": {
-   "ad": "Güneysuspor",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "besiktasjimnastik": {
-   "ad": "Beşiktaş Jimnastik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1903,
-    "sehir": "İstanbul",
-    "stat": "Beşiktaş Stadyumu"
-   }
-  },
   "mihaliccikbelediyesi": {
    "ad": "Mihalıççık Belediyesi",
    "branslar": [
@@ -3284,24 +3261,6 @@
   },
   "sivasioi": {
    "ad": "Sivas İöi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "ordugsim": {
-   "ad": "Ordu Gsim",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "tasovabelediyesi": {
-   "ad": "Taşova Belediyesi",
    "branslar": [
     "hentbol"
    ],
@@ -3417,6 +3376,28 @@
     "hentbol:diger"
    ]
   },
+  "guneysuspor": {
+   "ad": "Güneysuspor",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "istanbulgenclik": {
+   "ad": "İstanbul Gençlik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 2024,
+    "sehir": "İstanbul"
+   }
+  },
   "marmarapendikhentbol": {
    "ad": "Marmara Pendik Hentbol",
    "branslar": [
@@ -3452,19 +3433,6 @@
    "ligler": [
     "hentbol:diger"
    ]
-  },
-  "istanbulgenclik": {
-   "ad": "İstanbul Gençlik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 2024,
-    "sehir": "İstanbul"
-   }
   },
   "turangrupirmak": {
    "ad": "Turan Grup Irmak",
@@ -3547,6 +3515,24 @@
     "hentbol:diger"
    ]
   },
+  "ordugsim": {
+   "ad": "Ordu Gsim",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "tasovabelediyesi": {
+   "ad": "Taşova Belediyesi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
   "adanasehitahmetmehmetorucsporlisesi": {
    "ad": "Adana Şehit Ahmet Mehmet Oruç Spor Lisesi",
    "branslar": [
@@ -3573,6 +3559,20 @@
    "ligler": [
     "hentbol:diger"
    ]
+  },
+  "besiktasjimnastik": {
+   "ad": "Beşiktaş Jimnastik",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ],
+   "kunye": {
+    "kurulus": 1903,
+    "sehir": "İstanbul",
+    "stat": "Beşiktaş Stadyumu"
+   }
   },
   "sportoto": {
    "ad": "Spor Toto",
