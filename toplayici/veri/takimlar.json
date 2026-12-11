@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-11T04:41:32.805Z",
+ "guncellendi": "2026-12-11T21:31:09.796Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 309,
@@ -400,12 +400,12 @@
       "besiktasjk",
       "beykozbelediyesi",
       "candarbey",
+      "defne",
       "diyarbakirbbsk",
       "elaziggencsporilmud",
       "erzurumgenclikvesporilmud",
       "esanakumerkez",
       "eskisehirbuyuksehir",
-      "giresunspor",
       "goztepediyetkapimagelsin",
       "guneysuspor",
       "istanbulgenclik",
@@ -413,7 +413,6 @@
       "karatekinidmanyurdu",
       "konyagsim",
       "marmarapendikhentbol",
-      "mihaliccikbelediyesi",
       "niluferbelediyesi",
       "ordugsim",
       "ozelidarekoroglu",
@@ -424,6 +423,7 @@
       "sivasgucubelediye",
       "sivasioi",
       "sportoto",
+      "suleymanpasabelediye",
       "tasovabelediyesi",
       "tedpolatlikoleji",
       "trabzonbbsk",
@@ -3227,29 +3227,6 @@
     "futbol:1000"
    ]
   },
-  "mihaliccikbelediyesi": {
-   "ad": "Mihalıççık Belediyesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "giresunspor": {
-   "ad": "Giresunspor",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1967,
-    "sehir": "Giresun",
-    "stat": "Giresun Atatürk Stadyumu"
-   }
-  },
   "1955batmanbelediyesi": {
    "ad": "1955 Batman Belediyesi",
    "branslar": [
@@ -3603,6 +3580,24 @@
   },
   "safaktepe": {
    "ad": "Şafaktepe",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "defne": {
+   "ad": "Defne",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "suleymanpasabelediye": {
+   "ad": "Süleymanpaşa Belediye",
    "branslar": [
     "hentbol"
    ],
