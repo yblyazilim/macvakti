@@ -1,3 +1,130 @@
 {
- "bekleyen": []
+ "bekleyen": [
+  {
+   "macId": "futbol:tff:SL:20261213fenerbahçetrabzonspor",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_198",
+    "takim_fenerbahçe",
+    "takim_trabzonspor"
+   ],
+   "baslik": "Bitti: Fenerbahçe 3-1 Trabzonspor",
+   "govde": "Süper Lig · 15. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261213bandırmasporkayserispor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_bandırmaspor",
+    "takim_kayserispor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Bandırma Spor - Kayserispor karşılaşması beIN Sports, TRT Spor ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261213ümraniyesporbatmanpetrolspor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_ümraniyespor",
+    "takim_batmanpetrolspor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Ümraniyespor - Batman Petrol Spor karşılaşması beIN Sports, TRT Spor ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261213smsgrupsarıyerbursaspor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_smsgrupsarıyer",
+    "takim_bursaspor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Sms Grup Sarıyer - Bursaspor karşılaşması beIN Sports, TRT Spor ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261213smsgrupsarıyerbursaspor",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_smsgrupsarıyer",
+    "takim_bursaspor"
+   ],
+   "baslik": "Bitti: Sms Grup Sarıyer 0-2 Bursaspor",
+   "govde": "1. Lig · 18. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:KSL:20261213galatasaraybeşiktaş",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_1000",
+    "takim_galatasaray",
+    "takim_beşiktaş"
+   ],
+   "baslik": "Sona erdi: Galatasaray 2-0 Beşiktaş",
+   "govde": "Kadın Futbol Süper Ligi · 13. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:KSL:20261213hakkarigücüsporsafimclbentonitünyeka",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_1000",
+    "takim_hakkarigücüspor",
+    "takim_safimclbentonitünyekadın"
+   ],
+   "baslik": "Hakkarigücü Spor 3-2 Safi Mcl Bentonit Ünye Kadın · Maç sona erdi",
+   "govde": "Kadın Futbol Süper Ligi · 13. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:KSL:20261213bakırköykadınfutbolkarademirgrupkays",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_1000",
+    "takim_bakırköykadınfutbol",
+    "takim_karademirgrupkayserikadın"
+   ],
+   "baslik": "Sona erdi: Bakırköy Kadın Futbol 2-4 Karademir Grup Kayseri Kadın",
+   "govde": "Kadın Futbol Süper Ligi · 13. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  },
+  {
+   "macId": "futbol:tff:KSL:20261213antalyasporkadınşilebilgidoğasportif",
+   "tip": "saat",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_1000",
+    "takim_antalyasporkadın",
+    "takim_şilebilgidoğasportifyatırımhizmetleri"
+   ],
+   "baslik": "Saat değişti: Antalyaspor Kadın - Şile Bilgidoğa Sportif Yatırım Hizmetleri",
+   "govde": "Karşılaşma 13:00 yerine 13:15'de oynanacak. Pazar, 13 Aralık.",
+   "oncelik": "yuksek",
+   "uretildi": "2026-12-14T07:16:25.713Z"
+  }
+ ]
 }
