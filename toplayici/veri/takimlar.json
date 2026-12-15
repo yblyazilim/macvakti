@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-14T07:16:35.981Z",
+ "guncellendi": "2026-12-15T03:45:31.944Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 333,
@@ -3239,24 +3239,6 @@
     "futbol:971-01"
    ]
   },
-  "karademirgrupkayserikadin": {
-   "ad": "Karademir Grup Kayseri Kadın",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:1000"
-   ]
-  },
-  "artidegervanspor": {
-   "ad": "Artı Değer Van Spor",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:142"
-   ]
-  },
   "defne": {
    "ad": "Defne",
    "branslar": [
@@ -3291,6 +3273,15 @@
    ],
    "ligler": [
     "hentbol:diger"
+   ]
+  },
+  "karademirgrupkayserikadin": {
+   "ad": "Karademir Grup Kayseri Kadın",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:1000"
    ]
   },
   "sivasioi": {
@@ -3620,21 +3611,17 @@
     "sehir": "Ankara"
    }
   },
-  "izmirbsb": {
-   "ad": "İzmir Bşb",
+  "goztepediyetkapimagelsin": {
+   "ad": "Göztepe Diyet Kapıma Gelsin",
    "branslar": [
     "hentbol"
    ],
    "ligler": [
     "hentbol:diger"
-   ],
-   "kunye": {
-    "kurulus": 1979,
-    "sehir": "İzmir"
-   }
+   ]
   },
-  "ozelidarekoroglu": {
-   "ad": "Özel İdare Köroğlu",
+  "guneysuspor": {
+   "ad": "Güneysuspor",
    "branslar": [
     "hentbol"
    ],
@@ -3742,17 +3729,21 @@
     "hentbol:diger"
    ]
   },
-  "goztepediyetkapimagelsin": {
-   "ad": "Göztepe Diyet Kapıma Gelsin",
+  "izmirbsb": {
+   "ad": "İzmir Bşb",
    "branslar": [
     "hentbol"
    ],
    "ligler": [
     "hentbol:diger"
-   ]
+   ],
+   "kunye": {
+    "kurulus": 1979,
+    "sehir": "İzmir"
+   }
   },
-  "guneysuspor": {
-   "ad": "Güneysuspor",
+  "ozelidarekoroglu": {
+   "ad": "Özel İdare Köroğlu",
    "branslar": [
     "hentbol"
    ],
@@ -3843,6 +3834,15 @@
    ],
    "ligler": [
     "hentbol:diger"
+   ]
+  },
+  "artidegervanspor": {
+   "ad": "Artı Değer Van Spor",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:142"
    ]
   },
   "eskisehirhentbol": {

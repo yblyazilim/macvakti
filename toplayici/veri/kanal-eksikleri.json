@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-14T07:16:25.719Z",
+ "guncellendi": "2026-12-15T03:45:02.506Z",
  "eksikler": [
   {
    "id": "hentbol:thf:4343",
@@ -191,10 +191,10 @@
    "tarih": "2026-12-19T12:00:00.000Z"
   },
   {
-   "id": "hentbol:thf:3208",
+   "id": "hentbol:thf:3130",
    "brans": "hentbol",
    "lig": "",
-   "mac": "İzmir Bşb - Özel İdare Köroğlu",
+   "mac": "Göztepe Diyet Kapıma Gelsin - Güneysuspor",
    "tarih": "2026-12-19T13:00:00.000Z"
   },
   {
@@ -233,10 +233,10 @@
    "tarih": "2026-12-19T14:30:00.000Z"
   },
   {
-   "id": "hentbol:thf:3130",
+   "id": "hentbol:thf:3208",
    "brans": "hentbol",
    "lig": "",
-   "mac": "Göztepe Diyet Kapıma Gelsin - Güneysuspor",
+   "mac": "İzmir Bşb - Özel İdare Köroğlu",
    "tarih": "2026-12-19T15:00:00.000Z"
   },
   {
@@ -350,6 +350,62 @@
    "lig": "Kadın Futbol Süper Ligi",
    "mac": "Şile Bilgidoğa Sportif Yatırım Hizmetleri - Safi Mcl Bentonit Ünye Kadın",
    "tarih": "2026-12-23T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110trabzonsporgalatasaray",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Trabzonspor - Galatasaray",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110şilebilgidoğasportifyatırımhizmetler",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Şile Bilgidoğa Sportif Yatırım Hizmetleri - Yüksekova",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110beşiktaşsafimclbentonitünyekadın",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Beşiktaş - Safi Mcl Bentonit Ünye Kadın",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110antalyasporkadınhaymana",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Antalyaspor Kadın - Haymana",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110ankarabüyükşehirbelediyesifomgetfene",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Ankara Büyükşehir Belediyesi Fomget - Fenerbahçe Arsavev Kadın Futbol Takımı",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110amedsportiffaaliyetlergiresunsanayis",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Amed Sportif Faaliyetler - Giresun Sanayispor",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110sultanbeyligücükarademirgrupkayserik",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Sultanbeyli Gücü - Karademir Grup Kayseri Kadın",
+   "tarih": "2027-01-10T10:00:00.000Z"
+  },
+  {
+   "id": "futbol:tff:KSL:20270110hakkarigücüsporbakırköykadınfutbol",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Hakkarigücü Spor - Bakırköy Kadın Futbol",
+   "tarih": "2027-01-10T10:00:00.000Z"
   }
  ]
 }
