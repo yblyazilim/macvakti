@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-12-15T03:45:31.944Z",
+ "guncellendi": "2026-12-15T23:57:39.516Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 333,
+ "takimSayisi": 331,
  "branslar": [
   {
    "k": "basketbol",
@@ -409,7 +409,6 @@
       "diyarbakirbbsk",
       "docotttonmarasgucu",
       "elaziggencsporilmud",
-      "erzurumgenclikvesporilmud",
       "eskisehirhentbol",
       "giresunspor",
       "goztepediyetkapimagelsin",
@@ -454,7 +453,6 @@
       "turangrupirmak",
       "usakgencliksporilmudurlugu",
       "vakfikebiratletik",
-      "vanbuyuksehirbld",
       "yenimahallebelediyesi",
       "yesilay"
      ]
@@ -3257,24 +3255,6 @@
     "hentbol:diger"
    ]
   },
-  "sehitfettahcevikogluoo": {
-   "ad": "Şehit Fettah Çevikoğlu O.O",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "docotttonmarasgucu": {
-   "ad": "Do Cottton Maraşgücü",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "karademirgrupkayserikadin": {
    "ad": "Karademir Grup Kayseri Kadın",
    "branslar": [
@@ -3367,24 +3347,6 @@
   },
   "pazarataturkanadolulisesi": {
    "ad": "Pazar Atatürk Anadolu Lisesi",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "vanbuyuksehirbld": {
-   "ad": "Van Büyükşehir Bld",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "erzurumgenclikvesporilmud": {
-   "ad": "Erzurum Gençlik Ve Spor İl Müd.",
    "branslar": [
     "hentbol"
    ],
@@ -3544,6 +3506,24 @@
     "kurulus": 1986,
     "sehir": "Sultanbeyli"
    }
+  },
+  "sehitfettahcevikogluoo": {
+   "ad": "Şehit Fettah Çevikoğlu O.O",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "docotttonmarasgucu": {
+   "ad": "Do Cottton Maraşgücü",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
   },
   "manisabuyuksehirbelediye": {
    "ad": "Manisa Büyükşehir Belediye",
