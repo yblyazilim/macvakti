@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-17T19:34:29.230Z",
+ "guncellendi": "2026-12-17T23:10:40.751Z",
  "eksikler": [
   {
    "id": "hentbol:thf:4343",
@@ -233,13 +233,6 @@
    "tarih": "2026-12-19T15:00:00.000Z"
   },
   {
-   "id": "hentbol:thf:3128",
-   "brans": "hentbol",
-   "lig": "",
-   "mac": "İstanbul Gençlik - Nilüfer Belediyesi",
-   "tarih": "2026-12-19T15:30:00.000Z"
-  },
-  {
    "id": "hentbol:thf:3325",
    "brans": "hentbol",
    "lig": "",
@@ -289,6 +282,13 @@
    "tarih": "2026-12-20T14:30:00.000Z"
   },
   {
+   "id": "futbol:tff:KSL:20261223sultanbeyligücüfenerbahçearsavevkadı",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "mac": "Sultanbeyli Gücü - Fenerbahçe Arsavev Kadın Futbol Takımı",
+   "tarih": "2026-12-23T09:00:00.000Z"
+  },
+  {
    "id": "futbol:tff:KSL:20261223galatasaraygiresunsanayispor",
    "brans": "futbol",
    "lig": "Kadın Futbol Süper Ligi",
@@ -314,13 +314,6 @@
    "brans": "futbol",
    "lig": "Kadın Futbol Süper Ligi",
    "mac": "Ankara Büyükşehir Belediyesi Fomget - Bakırköy Kadın Futbol",
-   "tarih": "2026-12-23T10:00:00.000Z"
-  },
-  {
-   "id": "futbol:tff:KSL:20261223sultanbeyligücüfenerbahçearsavevkadı",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "mac": "Sultanbeyli Gücü - Fenerbahçe Arsavev Kadın Futbol Takımı",
    "tarih": "2026-12-23T10:00:00.000Z"
   },
   {

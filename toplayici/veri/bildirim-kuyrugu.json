@@ -1,3 +1,73 @@
 {
- "bekleyen": []
+ "bekleyen": [
+  {
+   "macId": "futbol:tff:1L:20261220istanbulsporsivasspor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_istanbulspor",
+    "takim_sivasspor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "İstanbulspor - Sivasspor karşılaşması TRT SPOR HD ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-17T23:10:40.743Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261220ığdırartıdeğervanspor",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_ığdır",
+    "takim_artıdeğervanspor"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Iğdır - Artı Değer Van Spor karşılaşması TRT SPOR HD ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-17T23:10:40.743Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261220muğlasporkeçiörengücü",
+   "tip": "kanal",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_muğlaspor",
+    "takim_keçiörengücü"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "Muğlaspor - Keçiörengücü karşılaşması TRT SPOR HD ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-17T23:10:40.743Z"
+  },
+  {
+   "macId": "futbol:tff:KSL:20261223sultanbeyligücüfenerbahçearsavevkadı",
+   "tip": "saat",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_1000",
+    "takim_sultanbeyligücü",
+    "takim_fenerbahçearsavevkadınfutboltakımı"
+   ],
+   "baslik": "Saat değişti: Sultanbeyli Gücü - Fenerbahçe Arsavev Kadın Futbol Takımı",
+   "govde": "Karşılaşma 13:00 yerine 12:00'de oynanacak. Çarşamba, 23 Aralık.",
+   "oncelik": "yuksek",
+   "uretildi": "2026-12-17T23:10:40.743Z"
+  },
+  {
+   "macId": "hentbol:thf:3128",
+   "tip": "kanal",
+   "konular": [
+    "brans_hentbol",
+    "takim_istanbulgençlik",
+    "takim_nilüferbelediyesi"
+   ],
+   "baslik": "Yayın kanalı güncellendi",
+   "govde": "İstanbul Gençlik - Nilüfer Belediyesi karşılaşması TRT SPOR YILDIZ ekranlarından yayınlanacak.",
+   "oncelik": "orta",
+   "uretildi": "2026-12-17T23:10:40.744Z"
+  }
+ ]
 }
