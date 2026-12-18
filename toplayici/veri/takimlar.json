@@ -1,8 +1,8 @@
 {
- "guncellendi": "2026-12-18T15:27:04.186Z",
+ "guncellendi": "2026-12-18T23:32:15.547Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 331,
+ "takimSayisi": 327,
  "branslar": [
   {
    "k": "basketbol",
@@ -404,7 +404,6 @@
       "beykozbelediyesi",
       "bingolyukselengenclik",
       "candarbey",
-      "defne",
       "denizligencliksporilmudurlugu",
       "diyarbakirbbsk",
       "docotttonmarasgucu",
@@ -434,7 +433,6 @@
       "ordugsim",
       "osmaniyearena",
       "ozelidarekoroglu",
-      "pazarataturkanadolulisesi",
       "polatlibelediyesiamator",
       "salihlibelediyesi",
       "saricambelediyesi",
@@ -444,7 +442,6 @@
       "sinop",
       "sivasioi",
       "sportoto",
-      "suleymanpasabelediye",
       "sultanbeylibelediye",
       "tasovabelediyesi",
       "tedpolatlikoleji",
@@ -452,7 +449,6 @@
       "trabzonbuyuksehirbel",
       "turangrupirmak",
       "usakgencliksporilmudurlugu",
-      "vakfikebiratletik",
       "yenimahallebelediyesi",
       "yesilay"
      ]
@@ -3237,24 +3233,6 @@
     "futbol:971-01"
    ]
   },
-  "defne": {
-   "ad": "Defne",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "suleymanpasabelediye": {
-   "ad": "Süleymanpaşa Belediye",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
   "karademirgrupkayserikadin": {
    "ad": "Karademir Grup Kayseri Kadın",
    "branslar": [
@@ -3329,24 +3307,6 @@
   },
   "kastamonudinamik": {
    "ad": "Kastamonu Dinamik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "vakfikebiratletik": {
-   "ad": "Vakfıkebir Atletik",
-   "branslar": [
-    "hentbol"
-   ],
-   "ligler": [
-    "hentbol:diger"
-   ]
-  },
-  "pazarataturkanadolulisesi": {
-   "ad": "Pazar Atatürk Anadolu Lisesi",
    "branslar": [
     "hentbol"
    ],
