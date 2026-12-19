@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-19T14:32:41.722Z",
+ "guncellendi": "2026-12-19T18:46:47.873Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 327,
@@ -3224,15 +3224,6 @@
     "basketbol:tbf-KBBL"
    ]
   },
-  "karademirgrupkayserikadin": {
-   "ad": "Karademir Grup Kayseri Kadın",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:1000"
-   ]
-  },
   "sivasioi": {
    "ad": "Sivas İöi",
    "branslar": [
@@ -3810,6 +3801,15 @@
    ],
    "ligler": [
     "hentbol:diger"
+   ]
+  },
+  "karademirgrupkayserikadin": {
+   "ad": "Karademir Grup Kayseri Kadın",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:1000"
    ]
   }
  }
