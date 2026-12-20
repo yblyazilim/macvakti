@@ -1,3 +1,32 @@
 {
- "bekleyen": []
+ "bekleyen": [
+  {
+   "macId": "futbol:tff:SL:20261220beşiktaşrizespor",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_198",
+    "takim_beşiktaş",
+    "takim_rizespor"
+   ],
+   "baslik": "Sona erdi: Beşiktaş 3-0 Rizespor",
+   "govde": "Süper Lig · 16. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-20T19:51:08.689Z"
+  },
+  {
+   "macId": "futbol:tff:1L:20261220muğlasporkeçiörengücü",
+   "tip": "bitti",
+   "konular": [
+    "brans_futbol",
+    "lig_futbol_142",
+    "takim_muğlaspor",
+    "takim_keçiörengücü"
+   ],
+   "baslik": "Bitti: Muğlaspor 1-3 Keçiörengücü",
+   "govde": "1. Lig · 19. Hafta",
+   "oncelik": "dusuk",
+   "uretildi": "2026-12-20T19:51:08.689Z"
+  }
+ ]
 }
