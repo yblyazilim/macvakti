@@ -1,13 +1,18 @@
 {
- "kontrolZamani": "2026-12-21T09:00:56.629Z",
+ "kontrolZamani": "2026-12-21T18:46:13.337Z",
  "durum": "sari",
  "hataSayisi": 0,
- "uyariSayisi": 1,
+ "uyariSayisi": 2,
  "bulgular": [
   {
    "seviye": "uyari",
    "baslik": "basketbol boş döndü",
    "detay": "Sezon dışı olabilir; sezon başladıysa ayrıştırıcı kırılmış demektir."
+  },
+  {
+   "seviye": "uyari",
+   "baslik": "Kanal çözüm oranı çok düşük",
+   "detay": "Yaklaşan 8 maçın yalnızca 0 tanesinde kanal var. Eşleştirme bozulmuş olabilir."
   }
  ],
  "ozet": {
@@ -17,8 +22,8 @@
    "hentbol": 37
   },
   "veriYasiDk": 0,
-  "yayinProgram": 1068,
-  "yaklasanMac": 11,
-  "kanalliYaklasan": 3
+  "yayinProgram": 1152,
+  "yaklasanMac": 8,
+  "kanalliYaklasan": 0
  }
 }
