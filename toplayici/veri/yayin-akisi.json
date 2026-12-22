@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-22T01:07:50.569Z",
- "adet": 1109,
+ "guncellendi": "2026-12-22T07:39:06.779Z",
+ "adet": 1114,
  "rapor": {
   "digiturk": {
    "durum": "bos",
@@ -9,7 +9,7 @@
   },
   "tvplus": {
    "durum": "tamam",
-   "adet": 1109,
+   "adet": 1114,
    "ornek": {
     "kanal": "A SPOR HD",
     "baslik": "Takım Oyunu",
@@ -2285,14 +2285,14 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "Aras Kargo - Fenerbahçe Medicana",
+   "baslik": "Aras Kargo - Fenerbahçe M.",
    "baslangicUtc": "2026-12-22T10:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": [
     "Aras Kargo",
-    "Fenerbahçe Medicana"
+    "Fenerbahçe M."
    ],
    "kaynak": "tvplus"
   },
@@ -2310,14 +2310,14 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "Eczacıbaşı - Türk Hava Yolları",
+   "baslik": "Eczacıbaşı - THY",
    "baslangicUtc": "2026-12-22T12:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": [
     "Eczacıbaşı",
-    "Türk Hava Yolları"
+    "THY"
    ],
    "kaynak": "tvplus"
   },
@@ -2357,14 +2357,14 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "Bahçeşehir Koleji - Bosna Bh Telecom",
+   "baslik": "Bahçeşehir K. - Bosna Bh T.",
    "baslangicUtc": "2026-12-22T16:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": [
-    "Bahçeşehir Koleji",
-    "Bosna Bh Telecom"
+    "Bahçeşehir K.",
+    "Bosna Bh T."
    ],
    "kaynak": "tvplus"
   },
@@ -2418,14 +2418,14 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "İtalya Süper Kupa Final Futbol Karşılaşmasıınter - Lazıo",
+   "baslik": "Inter - Lazio",
    "baslangicUtc": "2026-12-22T23:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": [
-    "İtalya Süper Final Futbol Karşılaşmasıınter",
-    "Lazıo"
+    "Inter",
+    "Lazio"
    ],
    "kaynak": "tvplus"
   },
@@ -7758,6 +7758,61 @@
    "kaynak": "tvplus"
   },
   {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "İtalya Basketbol Ligi",
+   "baslangicUtc": "2026-12-29T03:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Tour Of Türkiye",
+   "baslangicUtc": "2026-12-29T05:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Dinamik Sabahlar",
+   "baslangicUtc": "2026-12-29T06:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Taha Erpulat İle Pilates",
+   "baslangicUtc": "2026-12-29T06:20:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Yoga",
+   "baslangicUtc": "2026-12-29T06:45:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
    "kanal": "TRT SPOR YILDIZ",
    "dijital": false,
    "baslik": "2026 Kış Olimpiyat Oyunları",
@@ -7920,7 +7975,7 @@
   {
    "kanal": "TRT SPOR YILDIZ",
    "dijital": false,
-   "baslik": "Albümdeki Yıldızlar",
+   "baslik": "Altın Kemer",
    "baslangicUtc": "2026-12-22T09:15:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -8075,7 +8130,7 @@
   {
    "kanal": "TRT SPOR YILDIZ",
    "dijital": false,
-   "baslik": "Albümdeki Yıldızlar",
+   "baslik": "Altın Kemer",
    "baslangicUtc": "2026-12-22T19:35:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
