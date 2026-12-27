@@ -1,11 +1,11 @@
 {
- "guncellendi": "2026-12-27T18:59:30.416Z",
+ "guncellendi": "2026-12-27T22:52:44.963Z",
  "surum": 1,
- "adet": 221,
+ "adet": 225,
  "rapor": {
   "futbol": {
    "durum": "tamam",
-   "adet": 192
+   "adet": 202
   },
   "basketbol": {
    "durum": "tamam",
@@ -13,7 +13,7 @@
   },
   "hentbol": {
    "durum": "tamam",
-   "adet": 29
+   "adet": 23
   },
   "voleybol": {
    "durum": "tamam",
@@ -21,23 +21,33 @@
   },
   "yayinAkisi": {
    "durum": "tamam",
-   "program": 1121,
+   "program": 1265,
    "eslesen": 0,
    "caprazDogrulanan": 0,
    "kaynaklar": {
-    "onbellek": true,
-    "bayat": false,
-    "yasDk": 279,
-    "sebep": "sakin-donem"
+    "digiturk": {
+     "durum": "bos",
+     "adet": 0,
+     "ornek": null
+    },
+    "tvplus": {
+     "durum": "tamam",
+     "adet": 1265,
+     "ornek": {
+      "kanal": "A SPOR HD",
+      "baslik": "Avrupa Gecesi",
+      "baslangic": "2026-12-27T00:00:00.000Z"
+     }
+    }
    }
   },
   "kanalOzet": {
-   "toplam": 221,
+   "toplam": 225,
    "elle": 0,
    "yayinAkisi": 0,
    "kaynak": 0,
-   "kural": 37,
-   "yok": 184,
+   "kural": 47,
+   "yok": 178,
    "dijital": 0
   }
  },
@@ -65,7 +75,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.364Z",
+   "guncellendi": "2026-12-27T22:47:04.701Z",
    "kaynak": "tff"
   },
   {
@@ -91,7 +101,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.365Z",
+   "guncellendi": "2026-12-27T22:47:04.701Z",
    "kaynak": "tff"
   },
   {
@@ -117,7 +127,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.365Z",
+   "guncellendi": "2026-12-27T22:47:04.702Z",
    "kaynak": "tff"
   },
   {
@@ -143,7 +153,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.048Z",
+   "guncellendi": "2026-12-27T22:47:14.280Z",
    "kaynak": "tff"
   },
   {
@@ -169,7 +179,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.048Z",
+   "guncellendi": "2026-12-27T22:47:14.280Z",
    "kaynak": "tff"
   },
   {
@@ -195,7 +205,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.049Z",
+   "guncellendi": "2026-12-27T22:47:14.280Z",
    "kaynak": "tff"
   },
   {
@@ -221,7 +231,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.049Z",
+   "guncellendi": "2026-12-27T22:47:14.281Z",
    "kaynak": "tff"
   },
   {
@@ -247,7 +257,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.412Z",
+   "guncellendi": "2026-12-27T22:47:06.237Z",
    "kaynak": "tff"
   },
   {
@@ -273,7 +283,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.365Z",
+   "guncellendi": "2026-12-27T22:47:04.702Z",
    "kaynak": "tff"
   },
   {
@@ -299,7 +309,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.563Z",
+   "guncellendi": "2026-12-27T22:47:07.246Z",
    "kaynak": "tff"
   },
   {
@@ -325,7 +335,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.427Z",
+   "guncellendi": "2026-12-27T22:47:03.513Z",
    "kaynak": "tff"
   },
   {
@@ -351,7 +361,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.428Z",
+   "guncellendi": "2026-12-27T22:47:03.514Z",
    "kaynak": "tff"
   },
   {
@@ -377,7 +387,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.366Z",
+   "guncellendi": "2026-12-27T22:47:04.702Z",
    "kaynak": "tff"
   },
   {
@@ -403,7 +413,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.366Z",
+   "guncellendi": "2026-12-27T22:47:04.702Z",
    "kaynak": "tff"
   },
   {
@@ -429,7 +439,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.366Z",
+   "guncellendi": "2026-12-27T22:47:04.703Z",
    "kaynak": "tff"
   },
   {
@@ -455,7 +465,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.563Z",
+   "guncellendi": "2026-12-27T22:47:07.246Z",
    "kaynak": "tff"
   },
   {
@@ -481,7 +491,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.564Z",
+   "guncellendi": "2026-12-27T22:47:07.246Z",
    "kaynak": "tff"
   },
   {
@@ -507,7 +517,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.428Z",
+   "guncellendi": "2026-12-27T22:47:03.514Z",
    "kaynak": "tff"
   },
   {
@@ -533,7 +543,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.564Z",
+   "guncellendi": "2026-12-27T22:47:07.247Z",
    "kaynak": "tff"
   },
   {
@@ -559,7 +569,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.564Z",
+   "guncellendi": "2026-12-27T22:47:07.247Z",
    "kaynak": "tff"
   },
   {
@@ -585,7 +595,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.049Z",
+   "guncellendi": "2026-12-27T22:47:14.281Z",
    "kaynak": "tff"
   },
   {
@@ -611,7 +621,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.050Z",
+   "guncellendi": "2026-12-27T22:47:14.281Z",
    "kaynak": "tff"
   },
   {
@@ -637,7 +647,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.428Z",
+   "guncellendi": "2026-12-27T22:47:03.514Z",
    "kaynak": "tff"
   },
   {
@@ -663,7 +673,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.050Z",
+   "guncellendi": "2026-12-27T22:47:14.282Z",
    "kaynak": "tff"
   },
   {
@@ -689,7 +699,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.050Z",
+   "guncellendi": "2026-12-27T22:47:14.282Z",
    "kaynak": "tff"
   },
   {
@@ -715,7 +725,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:01.050Z",
+   "guncellendi": "2026-12-27T22:47:14.282Z",
    "kaynak": "tff"
   },
   {
@@ -741,7 +751,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.428Z",
+   "guncellendi": "2026-12-27T22:47:03.514Z",
    "kaynak": "tff"
   },
   {
@@ -767,7 +777,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.429Z",
+   "guncellendi": "2026-12-27T22:47:03.515Z",
    "kaynak": "tff"
   },
   {
@@ -793,7 +803,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.412Z",
+   "guncellendi": "2026-12-27T22:47:06.238Z",
    "kaynak": "tff"
   },
   {
@@ -819,7 +829,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.412Z",
+   "guncellendi": "2026-12-27T22:47:06.238Z",
    "kaynak": "tff"
   },
   {
@@ -845,7 +855,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.565Z",
+   "guncellendi": "2026-12-27T22:47:07.247Z",
    "kaynak": "tff"
   },
   {
@@ -871,7 +881,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.429Z",
+   "guncellendi": "2026-12-27T22:47:03.515Z",
    "kaynak": "tff"
   },
   {
@@ -897,7 +907,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.429Z",
+   "guncellendi": "2026-12-27T22:47:03.515Z",
    "kaynak": "tff"
   },
   {
@@ -923,7 +933,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.413Z",
+   "guncellendi": "2026-12-27T22:47:06.238Z",
    "kaynak": "tff"
   },
   {
@@ -949,7 +959,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.413Z",
+   "guncellendi": "2026-12-27T22:47:06.238Z",
    "kaynak": "tff"
   },
   {
@@ -975,7 +985,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.367Z",
+   "guncellendi": "2026-12-27T22:47:04.703Z",
    "kaynak": "tff"
   },
   {
@@ -1001,7 +1011,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.367Z",
+   "guncellendi": "2026-12-27T22:47:04.703Z",
    "kaynak": "tff"
   },
   {
@@ -1027,7 +1037,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.565Z",
+   "guncellendi": "2026-12-27T22:47:07.247Z",
    "kaynak": "tff"
   },
   {
@@ -1053,7 +1063,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.565Z",
+   "guncellendi": "2026-12-27T22:47:07.248Z",
    "kaynak": "tff"
   },
   {
@@ -1079,7 +1089,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.413Z",
+   "guncellendi": "2026-12-27T22:47:06.239Z",
    "kaynak": "tff"
   },
   {
@@ -1105,7 +1115,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.430Z",
+   "guncellendi": "2026-12-27T22:47:03.516Z",
    "kaynak": "tff"
   },
   {
@@ -1131,7 +1141,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.414Z",
+   "guncellendi": "2026-12-27T22:47:06.239Z",
    "kaynak": "tff"
   },
   {
@@ -1157,7 +1167,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.414Z",
+   "guncellendi": "2026-12-27T22:47:06.239Z",
    "kaynak": "tff"
   },
   {
@@ -1183,7 +1193,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.565Z",
+   "guncellendi": "2026-12-27T22:47:07.248Z",
    "kaynak": "tff"
   },
   {
@@ -1209,7 +1219,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.941Z",
+   "guncellendi": "2026-12-27T22:47:15.200Z",
    "kaynak": "tff"
   },
   {
@@ -1235,7 +1245,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.980Z",
+   "guncellendi": "2026-12-27T22:47:07.413Z",
    "kaynak": "tff"
   },
   {
@@ -1261,7 +1271,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.365Z",
+   "guncellendi": "2026-12-27T22:47:05.889Z",
    "kaynak": "tff"
   },
   {
@@ -1287,7 +1297,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.624Z",
+   "guncellendi": "2026-12-27T22:47:08.666Z",
    "kaynak": "tff"
   },
   {
@@ -1313,7 +1323,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.941Z",
+   "guncellendi": "2026-12-27T22:47:15.200Z",
    "kaynak": "tff"
   },
   {
@@ -1339,7 +1349,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.449Z",
+   "guncellendi": "2026-12-27T22:47:05.154Z",
    "kaynak": "tff"
   },
   {
@@ -1365,7 +1375,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.365Z",
+   "guncellendi": "2026-12-27T22:47:05.889Z",
    "kaynak": "tff"
   },
   {
@@ -1391,7 +1401,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.625Z",
+   "guncellendi": "2026-12-27T22:47:08.667Z",
    "kaynak": "tff"
   },
   {
@@ -1417,7 +1427,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.625Z",
+   "guncellendi": "2026-12-27T22:47:08.667Z",
    "kaynak": "tff"
   },
   {
@@ -1443,7 +1453,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.625Z",
+   "guncellendi": "2026-12-27T22:47:08.667Z",
    "kaynak": "tff"
   },
   {
@@ -1469,7 +1479,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.449Z",
+   "guncellendi": "2026-12-27T22:47:05.154Z",
    "kaynak": "tff"
   },
   {
@@ -1495,7 +1505,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.449Z",
+   "guncellendi": "2026-12-27T22:47:05.154Z",
    "kaynak": "tff"
   },
   {
@@ -1521,7 +1531,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.450Z",
+   "guncellendi": "2026-12-27T22:47:05.155Z",
    "kaynak": "tff"
   },
   {
@@ -1547,7 +1557,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.980Z",
+   "guncellendi": "2026-12-27T22:47:07.413Z",
    "kaynak": "tff"
   },
   {
@@ -1573,7 +1583,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.365Z",
+   "guncellendi": "2026-12-27T22:47:05.890Z",
    "kaynak": "tff"
   },
   {
@@ -1599,7 +1609,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.941Z",
+   "guncellendi": "2026-12-27T22:47:15.200Z",
    "kaynak": "tff"
   },
   {
@@ -1625,7 +1635,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.980Z",
+   "guncellendi": "2026-12-27T22:47:07.413Z",
    "kaynak": "tff"
   },
   {
@@ -1651,7 +1661,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.980Z",
+   "guncellendi": "2026-12-27T22:47:07.414Z",
    "kaynak": "tff"
   },
   {
@@ -1677,7 +1687,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.366Z",
+   "guncellendi": "2026-12-27T22:47:05.890Z",
    "kaynak": "tff"
   },
   {
@@ -1703,7 +1713,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.942Z",
+   "guncellendi": "2026-12-27T22:47:15.201Z",
    "kaynak": "tff"
   },
   {
@@ -1729,7 +1739,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.942Z",
+   "guncellendi": "2026-12-27T22:47:15.201Z",
    "kaynak": "tff"
   },
   {
@@ -1755,7 +1765,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.942Z",
+   "guncellendi": "2026-12-27T22:47:15.201Z",
    "kaynak": "tff"
   },
   {
@@ -1781,7 +1791,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.450Z",
+   "guncellendi": "2026-12-27T22:47:05.155Z",
    "kaynak": "tff"
   },
   {
@@ -1807,7 +1817,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.450Z",
+   "guncellendi": "2026-12-27T22:47:05.155Z",
    "kaynak": "tff"
   },
   {
@@ -1833,7 +1843,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.451Z",
+   "guncellendi": "2026-12-27T22:47:05.155Z",
    "kaynak": "tff"
   },
   {
@@ -1859,7 +1869,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.625Z",
+   "guncellendi": "2026-12-27T22:47:08.667Z",
    "kaynak": "tff"
   },
   {
@@ -1885,7 +1895,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.626Z",
+   "guncellendi": "2026-12-27T22:47:08.668Z",
    "kaynak": "tff"
   },
   {
@@ -1911,7 +1921,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.626Z",
+   "guncellendi": "2026-12-27T22:47:08.668Z",
    "kaynak": "tff"
   },
   {
@@ -1937,7 +1947,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.942Z",
+   "guncellendi": "2026-12-27T22:47:15.202Z",
    "kaynak": "tff"
   },
   {
@@ -1963,7 +1973,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.943Z",
+   "guncellendi": "2026-12-27T22:47:15.202Z",
    "kaynak": "tff"
   },
   {
@@ -1989,7 +1999,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:02.943Z",
+   "guncellendi": "2026-12-27T22:47:15.202Z",
    "kaynak": "tff"
   },
   {
@@ -2015,7 +2025,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.451Z",
+   "guncellendi": "2026-12-27T22:47:05.156Z",
    "kaynak": "tff"
   },
   {
@@ -2041,7 +2051,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.981Z",
+   "guncellendi": "2026-12-27T22:47:07.414Z",
    "kaynak": "tff"
   },
   {
@@ -2067,7 +2077,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.981Z",
+   "guncellendi": "2026-12-27T22:47:07.414Z",
    "kaynak": "tff"
   },
   {
@@ -2093,7 +2103,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.981Z",
+   "guncellendi": "2026-12-27T22:47:07.415Z",
    "kaynak": "tff"
   },
   {
@@ -2119,7 +2129,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.366Z",
+   "guncellendi": "2026-12-27T22:47:05.890Z",
    "kaynak": "tff"
   },
   {
@@ -2145,7 +2155,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.366Z",
+   "guncellendi": "2026-12-27T22:47:05.891Z",
    "kaynak": "tff"
   },
   {
@@ -2171,7 +2181,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.367Z",
+   "guncellendi": "2026-12-27T22:47:05.891Z",
    "kaynak": "tff"
   },
   {
@@ -2197,7 +2207,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.367Z",
+   "guncellendi": "2026-12-27T22:47:05.891Z",
    "kaynak": "tff"
   },
   {
@@ -2223,7 +2233,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:53.451Z",
+   "guncellendi": "2026-12-27T22:47:05.156Z",
    "kaynak": "tff"
   },
   {
@@ -2249,7 +2259,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.982Z",
+   "guncellendi": "2026-12-27T22:47:07.415Z",
    "kaynak": "tff"
   },
   {
@@ -2275,7 +2285,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:55.367Z",
+   "guncellendi": "2026-12-27T22:47:05.891Z",
    "kaynak": "tff"
   },
   {
@@ -2301,7 +2311,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.626Z",
+   "guncellendi": "2026-12-27T22:47:08.668Z",
    "kaynak": "tff"
   },
   {
@@ -2327,7 +2337,92 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:58.627Z",
+   "guncellendi": "2026-12-27T22:47:08.669Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261218kasımpaşafenerbahçe",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-18T17:00:00.000Z",
+   "evSahibi": "Kasımpaşa",
+   "deplasman": "Fenerbahçe",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 0,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.528Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261218amedsportiffaaliyetlergöztepe",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-18T17:00:00.000Z",
+   "evSahibi": "Amed Sportif Faaliyetler",
+   "deplasman": "Göztepe",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 3,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.528Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261218bursasporümraniyespor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-18T17:00:00.000Z",
+   "evSahibi": "Bursaspor",
+   "deplasman": "Ümraniyespor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 2,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.985Z",
    "kaynak": "tff"
   },
   {
@@ -2353,7 +2448,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.221Z",
+   "guncellendi": "2026-12-27T22:47:03.362Z",
    "kaynak": "tff"
   },
   {
@@ -2379,7 +2474,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.222Z",
+   "guncellendi": "2026-12-27T22:47:03.362Z",
    "kaynak": "tff"
   },
   {
@@ -2405,7 +2500,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.273Z",
+   "guncellendi": "2026-12-27T22:47:06.139Z",
    "kaynak": "tff"
   },
   {
@@ -2431,7 +2526,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.244Z",
+   "guncellendi": "2026-12-27T22:47:03.218Z",
    "kaynak": "tff"
   },
   {
@@ -2457,7 +2552,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.245Z",
+   "guncellendi": "2026-12-27T22:47:03.219Z",
    "kaynak": "tff"
   },
   {
@@ -2483,7 +2578,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.245Z",
+   "guncellendi": "2026-12-27T22:47:03.219Z",
    "kaynak": "tff"
   },
   {
@@ -2509,7 +2604,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.245Z",
+   "guncellendi": "2026-12-27T22:47:03.219Z",
    "kaynak": "tff"
   },
   {
@@ -2535,7 +2630,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.395Z",
+   "guncellendi": "2026-12-27T22:47:07.142Z",
    "kaynak": "tff"
   },
   {
@@ -2561,7 +2656,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.678Z",
+   "guncellendi": "2026-12-27T22:47:10.054Z",
    "kaynak": "tff"
   },
   {
@@ -2587,7 +2682,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.678Z",
+   "guncellendi": "2026-12-27T22:47:10.054Z",
    "kaynak": "tff"
   },
   {
@@ -2613,7 +2708,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.678Z",
+   "guncellendi": "2026-12-27T22:47:10.054Z",
    "kaynak": "tff"
   },
   {
@@ -2639,7 +2734,64 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.678Z",
+   "guncellendi": "2026-12-27T22:47:10.054Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261219konyasporeyüpspor",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-19T10:30:00.000Z",
+   "evSahibi": "Konyaspor",
+   "deplasman": "Eyüpspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 1,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.529Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261219batmanpetrolsporantalyaspor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-19T10:30:00.000Z",
+   "evSahibi": "Batman Petrol Spor",
+   "deplasman": "Antalyaspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 3,
+   "skorDep": 2,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.985Z",
    "kaynak": "tff"
   },
   {
@@ -2665,7 +2817,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.222Z",
+   "guncellendi": "2026-12-27T22:47:03.362Z",
    "kaynak": "tff"
   },
   {
@@ -2691,7 +2843,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.222Z",
+   "guncellendi": "2026-12-27T22:47:03.363Z",
    "kaynak": "tff"
   },
   {
@@ -2717,7 +2869,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.274Z",
+   "guncellendi": "2026-12-27T22:47:06.139Z",
    "kaynak": "tff"
   },
   {
@@ -2743,7 +2895,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.246Z",
+   "guncellendi": "2026-12-27T22:47:03.219Z",
    "kaynak": "tff"
   },
   {
@@ -2769,7 +2921,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.395Z",
+   "guncellendi": "2026-12-27T22:47:07.142Z",
    "kaynak": "tff"
   },
   {
@@ -2795,7 +2947,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.396Z",
+   "guncellendi": "2026-12-27T22:47:07.143Z",
    "kaynak": "tff"
   },
   {
@@ -2821,7 +2973,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.396Z",
+   "guncellendi": "2026-12-27T22:47:07.143Z",
    "kaynak": "tff"
   },
   {
@@ -2847,7 +2999,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.222Z",
+   "guncellendi": "2026-12-27T22:47:03.363Z",
    "kaynak": "tff"
   },
   {
@@ -2873,7 +3025,150 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.396Z",
+   "guncellendi": "2026-12-27T22:47:07.143Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261219başakşehirerzurumspor",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-19T13:00:00.000Z",
+   "evSahibi": "Başakşehir",
+   "deplasman": "Erzurumspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 1,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.529Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261219kayserisporboluspor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-19T13:00:00.000Z",
+   "evSahibi": "Kayserispor",
+   "deplasman": "Boluspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 1,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.985Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261219esenlereroksporbandırmaspor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-19T13:00:00.000Z",
+   "evSahibi": "Esenler Erokspor",
+   "deplasman": "Bandırma Spor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 8,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.986Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261219galatasarayalanyaspor",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-19T16:00:00.000Z",
+   "evSahibi": "Galatasaray",
+   "deplasman": "Alanyaspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 1,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.529Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261219karagümrükbodrum",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-19T16:00:00.000Z",
+   "evSahibi": "Karagümrük",
+   "deplasman": "Bodrum",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 1,
+   "skorDep": 2,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.986Z",
    "kaynak": "tff"
   },
   {
@@ -2899,7 +3194,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.223Z",
+   "guncellendi": "2026-12-27T22:47:03.364Z",
    "kaynak": "tff"
   },
   {
@@ -2925,7 +3220,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.223Z",
+   "guncellendi": "2026-12-27T22:47:03.364Z",
    "kaynak": "tff"
   },
   {
@@ -2951,7 +3246,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.223Z",
+   "guncellendi": "2026-12-27T22:47:03.365Z",
    "kaynak": "tff"
   },
   {
@@ -2977,7 +3272,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.274Z",
+   "guncellendi": "2026-12-27T22:47:06.139Z",
    "kaynak": "tff"
   },
   {
@@ -3003,7 +3298,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.274Z",
+   "guncellendi": "2026-12-27T22:47:06.139Z",
    "kaynak": "tff"
   },
   {
@@ -3029,7 +3324,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.246Z",
+   "guncellendi": "2026-12-27T22:47:03.220Z",
    "kaynak": "tff"
   },
   {
@@ -3055,7 +3350,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.246Z",
+   "guncellendi": "2026-12-27T22:47:03.220Z",
    "kaynak": "tff"
   },
   {
@@ -3081,7 +3376,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.396Z",
+   "guncellendi": "2026-12-27T22:47:07.144Z",
    "kaynak": "tff"
   },
   {
@@ -3107,7 +3402,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.397Z",
+   "guncellendi": "2026-12-27T22:47:07.144Z",
    "kaynak": "tff"
   },
   {
@@ -3133,7 +3428,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.679Z",
+   "guncellendi": "2026-12-27T22:47:10.055Z",
    "kaynak": "tff"
   },
   {
@@ -3159,7 +3454,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.679Z",
+   "guncellendi": "2026-12-27T22:47:10.055Z",
    "kaynak": "tff"
   },
   {
@@ -3185,7 +3480,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.679Z",
+   "guncellendi": "2026-12-27T22:47:10.055Z",
    "kaynak": "tff"
   },
   {
@@ -3211,7 +3506,64 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:59.680Z",
+   "guncellendi": "2026-12-27T22:47:10.056Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:SL:20261220gençlerbirliğiçorum",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-20T10:30:00.000Z",
+   "evSahibi": "Gençlerbirliği",
+   "deplasman": "Çorum",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 2,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.530Z",
+   "kaynak": "tff"
+  },
+  {
+   "id": "futbol:tff:1L:20261220istanbulsporsivasspor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-20T10:30:00.000Z",
+   "evSahibi": "İstanbulspor",
+   "deplasman": "Sivasspor",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bitti",
+   "skorEv": 3,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:47:00.986Z",
    "kaynak": "tff"
   },
   {
@@ -3237,7 +3589,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.274Z",
+   "guncellendi": "2026-12-27T22:47:06.140Z",
    "kaynak": "tff"
   },
   {
@@ -3263,7 +3615,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:52.224Z",
+   "guncellendi": "2026-12-27T22:47:03.365Z",
    "kaynak": "tff"
   },
   {
@@ -3289,7 +3641,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.275Z",
+   "guncellendi": "2026-12-27T22:47:06.140Z",
    "kaynak": "tff"
   },
   {
@@ -3315,7 +3667,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.247Z",
+   "guncellendi": "2026-12-27T22:47:03.220Z",
    "kaynak": "tff"
   },
   {
@@ -3341,7 +3693,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.247Z",
+   "guncellendi": "2026-12-27T22:47:03.221Z",
    "kaynak": "tff"
   },
   {
@@ -3367,7 +3719,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.275Z",
+   "guncellendi": "2026-12-27T22:47:06.140Z",
    "kaynak": "tff"
   },
   {
@@ -3393,7 +3745,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:54.275Z",
+   "guncellendi": "2026-12-27T22:47:06.141Z",
    "kaynak": "tff"
   },
   {
@@ -3419,7 +3771,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.397Z",
+   "guncellendi": "2026-12-27T22:47:07.144Z",
    "kaynak": "tff"
   },
   {
@@ -3445,207 +3797,225 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:56.397Z",
+   "guncellendi": "2026-12-27T22:47:07.144Z",
    "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3276",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "Elazığ Genç. Spor İl Müd.",
-   "deplasman": "Ordu Gsim",
+   "id": "futbol:tff:SL:20261220samsunsporgaziantep",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-20T13:00:00.000Z",
+   "evSahibi": "Samsunspor",
+   "deplasman": "Gaziantep",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 35,
-   "skorDep": 33,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 1,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.530Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3277",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "1955 Batman Belediyesi",
-   "deplasman": "Seyhan Belediye",
+   "id": "futbol:tff:1L:20261220ığdırartıdeğervanspor",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-20T13:00:00.000Z",
+   "evSahibi": "Iğdır",
+   "deplasman": "Artı Değer Van Spor",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 44,
-   "skorDep": 38,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 2,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.986Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3279",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "Sarıçam Belediye",
-   "deplasman": "Taşova Belediyesi",
+   "id": "futbol:tff:SL:20261220beşiktaşrizespor",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-20T16:00:00.000Z",
+   "evSahibi": "Beşiktaş",
+   "deplasman": "Rizespor",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 27,
-   "skorDep": 27,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 3,
+   "skorDep": 0,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.530Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3444",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "Sivas Gücü Belediye",
-   "deplasman": "Ardeşen Belediyesi",
+   "id": "futbol:tff:1L:20261220muğlasporkeçiörengücü",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-20T16:00:00.000Z",
+   "evSahibi": "Muğlaspor",
+   "deplasman": "Keçiörengücü",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 39,
-   "skorDep": 34,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 1,
+   "skorDep": 3,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.987Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3447",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "Toroslar Belediyesi",
-   "deplasman": "Adana Şehit Ahmet Mehmet Oruç Spor Lisesi",
+   "id": "futbol:tff:1L:20261221mardin1969sporpendiksporfutbol",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-21T14:00:00.000Z",
+   "evSahibi": "Mardin 1969 Spor",
+   "deplasman": "Pendikspor Futbol",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 31,
-   "skorDep": 23,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 1,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.987Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:4286",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T10:00:00.000Z",
-   "evSahibi": "Pazar Atatürk Anadolu Lisesi",
-   "deplasman": "Van Büyükşehir Bld",
+   "id": "futbol:tff:SL:20261221trabzonsporkocaelispor",
+   "brans": "futbol",
+   "lig": "Süper Lig",
+   "ligId": "198",
+   "sezon": "2026-2027",
+   "hafta": "16. Hafta",
+   "baslangicUtc": "2026-12-21T17:00:00.000Z",
+   "evSahibi": "Trabzonspor",
+   "deplasman": "Kocaelispor",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 40,
-   "skorDep": 29,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 0,
+   "skorDep": 1,
+   "kanallar": [
+    "beIN Sports"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.530Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3214",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Turan Grup Irmak",
-   "deplasman": "İzmir Bşb",
+   "id": "futbol:tff:1L:20261221manisasmsgrupsarıyer",
+   "brans": "futbol",
+   "lig": "1. Lig",
+   "ligId": "142",
+   "sezon": "2026-2027",
+   "hafta": "19. Hafta",
+   "baslangicUtc": "2026-12-21T17:00:00.000Z",
+   "evSahibi": "Manisa",
+   "deplasman": "Sms Grup Sarıyer",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 32,
-   "skorDep": 29,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
+   "skorEv": 6,
+   "skorDep": 2,
+   "kanallar": [
+    "beIN Sports",
+    "TRT Spor"
+   ],
+   "kanalKaynak": "kural",
+   "kanalGuven": 50,
    "kanalDogrulayan": 0,
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:00.987Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3397",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223sultanbeyligücüfenerbahçearsavevkadı",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Aksaray Belediye Spor",
-   "deplasman": "Yenimahalle Belediyesi",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T09:00:00.000Z",
+   "evSahibi": "Sultanbeyli Gücü",
+   "deplasman": "Fenerbahçe Arsavev Kadın Futbol Takımı",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 36,
-   "skorDep": 29,
+   "skorEv": 0,
+   "skorDep": 8,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3653,25 +4023,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.208Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3398",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223hakkarigücüsporhaymana",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Polatlı Belediyesi Amatör",
-   "deplasman": "Keçiören Belediyesi Bağlum",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Hakkarigücü Spor",
+   "deplasman": "Haymana",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 41,
-   "skorDep": 27,
+   "skorEv": 2,
+   "skorDep": 1,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3679,25 +4049,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.209Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3399",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223trabzonsporkarademirgrupkayserikadın",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Eskişehir Hentbol",
-   "deplasman": "Kepez Belediyesi",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Trabzonspor",
+   "deplasman": "Karademir Grup Kayseri Kadın",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 33,
-   "skorDep": 35,
+   "skorEv": 1,
+   "skorDep": 0,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3705,25 +4075,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.209Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:3445",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223ankarabüyükşehirbelediyesifomgetbakı",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Kastamonu Dinamik",
-   "deplasman": "Sinop",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Ankara Büyükşehir Belediyesi Fomget",
+   "deplasman": "Bakırköy Kadın Futbol",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 31,
-   "skorDep": 37,
+   "skorEv": 8,
+   "skorDep": 0,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3731,25 +4101,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.210Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:4262",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223antalyasporkadınyüksekova",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Köyceğiz Belediyesi",
-   "deplasman": "Uşak Gençlik Spor İl Müdürlüğü",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Antalyaspor Kadın",
+   "deplasman": "Yüksekova",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 29,
-   "skorDep": 36,
+   "skorEv": 0,
+   "skorDep": 1,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3757,25 +4127,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.210Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:4264",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223amedsportiffaaliyetlerbeşiktaş",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Yeşilay",
-   "deplasman": "Bingöl Yükselen Gençlik",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Amed Sportif Faaliyetler",
+   "deplasman": "Beşiktaş",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 34,
-   "skorDep": 38,
+   "skorEv": 1,
+   "skorDep": 1,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3783,25 +4153,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.210Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:4336",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223şilebilgidoğasportifyatırımhizmetler",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Yükselen Gençlik",
-   "deplasman": "1955 Batman Belediyesi (K)",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T10:00:00.000Z",
+   "evSahibi": "Şile Bilgidoğa Sportif Yatırım Hizmetleri",
+   "deplasman": "Safi Mcl Bentonit Ünye Kadın",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 25,
-   "skorDep": 34,
+   "skorEv": 1,
+   "skorDep": 3,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3809,25 +4179,25 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.211Z",
+   "kaynak": "tff"
   },
   {
-   "id": "hentbol:thf:4354",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
+   "id": "futbol:tff:KSL:20261223galatasaraygiresunsanayispor",
+   "brans": "futbol",
+   "lig": "Kadın Futbol Süper Ligi",
+   "ligId": "1000",
    "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T11:00:00.000Z",
-   "evSahibi": "Kırklareli Gençlik",
-   "deplasman": "Süleymanpaşa Belediye",
+   "hafta": "15. Hafta",
+   "baslangicUtc": "2026-12-23T11:00:00.000Z",
+   "evSahibi": "Galatasaray",
+   "deplasman": "Giresun Sanayispor",
    "mekan": "",
    "sehir": "",
    "hakem": "",
    "durum": "bitti",
-   "skorEv": 46,
-   "skorDep": 24,
+   "skorEv": 6,
+   "skorDep": 0,
    "kanallar": [],
    "kanalKaynak": "",
    "kanalGuven": 0,
@@ -3835,268 +4205,8 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:3213",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T12:00:00.000Z",
-   "evSahibi": "Aydın Ptt",
-   "deplasman": "Beşiktaş Jk",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 26,
-   "skorDep": 32,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4337",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T12:00:00.000Z",
-   "evSahibi": "Cizre Yıldızlar",
-   "deplasman": "Diyarbakır Bşb",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 30,
-   "skorDep": 43,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:3446",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T13:00:00.000Z",
-   "evSahibi": "Osmaniye Arena",
-   "deplasman": "Güneşin Çocukları",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 23,
-   "skorDep": 35,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.356Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4338",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T13:00:00.000Z",
-   "evSahibi": "Bolu Belediye",
-   "deplasman": "Konak Belediyesi",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 25,
-   "skorDep": 24,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4339",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T13:00:00.000Z",
-   "evSahibi": "Eskişehir Hentbol Perileri",
-   "deplasman": "Manisa Büyükşehir Belediye (R2)",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 30,
-   "skorDep": 23,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4351",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T13:00:00.000Z",
-   "evSahibi": "Esan Akü Merkez",
-   "deplasman": "Ankara Gençlik Merkezleri",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 18,
-   "skorDep": 29,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4353",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T13:00:00.000Z",
-   "evSahibi": "Defne",
-   "deplasman": "Çatalca Belediye",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 20,
-   "skorDep": 39,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:3183",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T14:00:00.000Z",
-   "evSahibi": "Yalıkavak",
-   "deplasman": "Manisa Büyükşehir Belediye",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 25,
-   "skorDep": 18,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:3215",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T15:00:00.000Z",
-   "evSahibi": "Marmara Pendik Hentbol",
-   "deplasman": "Nilüfer Belediyesi",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 36,
-   "skorDep": 32,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
-   "kaynak": "thf"
-  },
-  {
-   "id": "hentbol:thf:4352",
-   "brans": "hentbol",
-   "lig": "",
-   "ligId": "",
-   "sezon": "",
-   "hafta": "",
-   "baslangicUtc": "2026-12-27T15:00:00.000Z",
-   "evSahibi": "Kastamonu Dsi",
-   "deplasman": "Şafaktepe",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bitti",
-   "skorEv": 39,
-   "skorDep": 26,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
-   "kaynak": "thf"
+   "guncellendi": "2026-12-27T22:47:17.211Z",
+   "kaynak": "tff"
   },
   {
    "id": "hentbol:thf:3217",
@@ -4121,7 +4231,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
+   "guncellendi": "2026-12-27T22:51:33.029Z",
    "kaynak": "thf"
   },
   {
@@ -4147,7 +4257,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
+   "guncellendi": "2026-12-27T22:51:33.029Z",
    "kaynak": "thf"
   },
   {
@@ -4173,7 +4283,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.355Z",
+   "guncellendi": "2026-12-27T22:51:33.029Z",
    "kaynak": "thf"
   },
   {
@@ -4199,7 +4309,501 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:59:26.357Z",
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4346",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Diyarbakır Bşb",
+   "deplasman": "Yükselen Gençlik",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4347",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "1955 Batman Belediyesi (K)",
+   "deplasman": "Cizre Yıldızlar",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4350",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Recep Tayyip Erdoğan Üni",
+   "deplasman": "Ordu Gençlik Spor İl Müdürlüğü",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4364",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Süleymanpaşa Belediye",
+   "deplasman": "Sultanbeyli Belediye",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.030Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4365",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Çatalca Belediye",
+   "deplasman": "Kırklareli Gençlik",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.030Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4366",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Niğde Belediye Gücü",
+   "deplasman": "Do Cottton Maraşgücü",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.030Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4367",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T10:00:00.000Z",
+   "evSahibi": "Hentbol Mersin",
+   "deplasman": "Şehit Fettah Çevikoğlu O.O",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.031Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3187",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T11:00:00.000Z",
+   "evSahibi": "Mc Sistem Yozgat Gsk",
+   "deplasman": "Yalıkavak",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3219",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T11:00:00.000Z",
+   "evSahibi": "Nilüfer Belediyesi",
+   "deplasman": "Aydın Ptt",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3333",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T11:00:00.000Z",
+   "evSahibi": "Aksaray Belediye Spor",
+   "deplasman": "Keçiören Belediyesi Bağlum",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3334",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T11:00:00.000Z",
+   "evSahibi": "Polatlı Belediyesi Amatör",
+   "deplasman": "Kepez Belediyesi",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3335",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T11:00:00.000Z",
+   "evSahibi": "Isparta Gençlik Ve Spor İl Müd.",
+   "deplasman": "Manisa Büyükşehir Belediye",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3184",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T12:00:00.000Z",
+   "evSahibi": "Manisa Büyükşehir Belediye",
+   "deplasman": "Odunpazarı",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.028Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3185",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T12:00:00.000Z",
+   "evSahibi": "Ortahisar Belediyesi",
+   "deplasman": "Bursa Büyükşehir Belediyesi",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.028Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4348",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T12:00:00.000Z",
+   "evSahibi": "Manisa Büyükşehir Belediye (R2)",
+   "deplasman": "Bolu Belediye",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3186",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T13:00:00.000Z",
+   "evSahibi": "Üsküdar Belediyesi",
+   "deplasman": "Göztepe",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.028Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:3332",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T13:00:00.000Z",
+   "evSahibi": "İzmir Büyükşehir Belediyesi",
+   "deplasman": "Yenimahalle Belediyesi",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4362",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T13:00:00.000Z",
+   "evSahibi": "Şafaktepe",
+   "deplasman": "Atlas Hentbol",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
+   "kaynak": "thf"
+  },
+  {
+   "id": "hentbol:thf:4363",
+   "brans": "hentbol",
+   "lig": "",
+   "ligId": "",
+   "sezon": "",
+   "hafta": "",
+   "baslangicUtc": "2027-01-03T15:00:00.000Z",
+   "evSahibi": "Ankara Gençlik Merkezleri",
+   "deplasman": "Kastamonu Dsi",
+   "mekan": "",
+   "sehir": "",
+   "hakem": "",
+   "durum": "bekliyor",
+   "skorEv": null,
+   "skorDep": null,
+   "kanallar": [],
+   "kanalKaynak": "",
+   "kanalGuven": 0,
+   "kanalDogrulayan": 0,
+   "dijitalYayin": false,
+   "kadroHazir": false,
+   "kadrolar": null,
+   "guncellendi": "2026-12-27T22:51:33.029Z",
    "kaynak": "thf"
   },
   {
@@ -4228,7 +4832,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.540Z",
+   "guncellendi": "2026-12-27T22:47:01.085Z",
    "kaynak": "tff"
   },
   {
@@ -4257,7 +4861,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.540Z",
+   "guncellendi": "2026-12-27T22:47:01.085Z",
    "kaynak": "tff"
   },
   {
@@ -4286,7 +4890,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.541Z",
+   "guncellendi": "2026-12-27T22:47:01.085Z",
    "kaynak": "tff"
   },
   {
@@ -4315,7 +4919,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.541Z",
+   "guncellendi": "2026-12-27T22:47:01.086Z",
    "kaynak": "tff"
   },
   {
@@ -4344,7 +4948,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.541Z",
+   "guncellendi": "2026-12-27T22:47:01.086Z",
    "kaynak": "tff"
   },
   {
@@ -4370,7 +4974,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.197Z",
+   "guncellendi": "2026-12-27T22:47:17.298Z",
    "kaynak": "tff"
   },
   {
@@ -4396,7 +5000,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.197Z",
+   "guncellendi": "2026-12-27T22:47:17.298Z",
    "kaynak": "tff"
   },
   {
@@ -4422,7 +5026,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.198Z",
+   "guncellendi": "2026-12-27T22:47:17.298Z",
    "kaynak": "tff"
   },
   {
@@ -4448,7 +5052,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.198Z",
+   "guncellendi": "2026-12-27T22:47:17.299Z",
    "kaynak": "tff"
   },
   {
@@ -4474,7 +5078,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.198Z",
+   "guncellendi": "2026-12-27T22:47:17.299Z",
    "kaynak": "tff"
   },
   {
@@ -4500,7 +5104,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.199Z",
+   "guncellendi": "2026-12-27T22:47:17.299Z",
    "kaynak": "tff"
   },
   {
@@ -4526,7 +5130,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.199Z",
+   "guncellendi": "2026-12-27T22:47:17.299Z",
    "kaynak": "tff"
   },
   {
@@ -4552,7 +5156,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.199Z",
+   "guncellendi": "2026-12-27T22:47:17.300Z",
    "kaynak": "tff"
   },
   {
@@ -4581,7 +5185,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.542Z",
+   "guncellendi": "2026-12-27T22:47:01.086Z",
    "kaynak": "tff"
   },
   {
@@ -4610,7 +5214,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.542Z",
+   "guncellendi": "2026-12-27T22:47:01.086Z",
    "kaynak": "tff"
   },
   {
@@ -4639,7 +5243,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.542Z",
+   "guncellendi": "2026-12-27T22:47:01.087Z",
    "kaynak": "tff"
   },
   {
@@ -4668,7 +5272,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.543Z",
+   "guncellendi": "2026-12-27T22:47:01.087Z",
    "kaynak": "tff"
   },
   {
@@ -4697,7 +5301,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.543Z",
+   "guncellendi": "2026-12-27T22:47:01.087Z",
    "kaynak": "tff"
   },
   {
@@ -4725,7 +5329,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.092Z",
+   "guncellendi": "2026-12-27T22:47:00.629Z",
    "kaynak": "tff"
   },
   {
@@ -4753,7 +5357,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.092Z",
+   "guncellendi": "2026-12-27T22:47:00.629Z",
    "kaynak": "tff"
   },
   {
@@ -4781,7 +5385,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.093Z",
+   "guncellendi": "2026-12-27T22:47:00.629Z",
    "kaynak": "tff"
   },
   {
@@ -4809,7 +5413,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.093Z",
+   "guncellendi": "2026-12-27T22:47:00.630Z",
    "kaynak": "tff"
   },
   {
@@ -4835,7 +5439,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.214Z",
+   "guncellendi": "2026-12-27T22:47:17.790Z",
    "kaynak": "tff"
   },
   {
@@ -4861,7 +5465,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.214Z",
+   "guncellendi": "2026-12-27T22:47:17.791Z",
    "kaynak": "tff"
   },
   {
@@ -4887,7 +5491,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.215Z",
+   "guncellendi": "2026-12-27T22:47:17.791Z",
    "kaynak": "tff"
   },
   {
@@ -4913,7 +5517,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.215Z",
+   "guncellendi": "2026-12-27T22:47:17.791Z",
    "kaynak": "tff"
   },
   {
@@ -4939,7 +5543,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.215Z",
+   "guncellendi": "2026-12-27T22:47:17.792Z",
    "kaynak": "tff"
   },
   {
@@ -4965,7 +5569,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.215Z",
+   "guncellendi": "2026-12-27T22:47:17.792Z",
    "kaynak": "tff"
   },
   {
@@ -4991,7 +5595,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.216Z",
+   "guncellendi": "2026-12-27T22:47:17.792Z",
    "kaynak": "tff"
   },
   {
@@ -5017,7 +5621,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.216Z",
+   "guncellendi": "2026-12-27T22:47:17.793Z",
    "kaynak": "tff"
   },
   {
@@ -5045,7 +5649,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.094Z",
+   "guncellendi": "2026-12-27T22:47:00.630Z",
    "kaynak": "tff"
   },
   {
@@ -5073,7 +5677,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.094Z",
+   "guncellendi": "2026-12-27T22:47:00.630Z",
    "kaynak": "tff"
   },
   {
@@ -5101,7 +5705,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.094Z",
+   "guncellendi": "2026-12-27T22:47:00.631Z",
    "kaynak": "tff"
   },
   {
@@ -5129,7 +5733,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.094Z",
+   "guncellendi": "2026-12-27T22:47:00.631Z",
    "kaynak": "tff"
   },
   {
@@ -5157,7 +5761,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.095Z",
+   "guncellendi": "2026-12-27T22:47:00.631Z",
    "kaynak": "tff"
   },
   {
@@ -5185,7 +5789,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.110Z",
+   "guncellendi": "2026-12-27T22:47:01.129Z",
    "kaynak": "tff"
   },
   {
@@ -5213,7 +5817,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.110Z",
+   "guncellendi": "2026-12-27T22:47:01.129Z",
    "kaynak": "tff"
   },
   {
@@ -5241,7 +5845,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.111Z",
+   "guncellendi": "2026-12-27T22:47:01.129Z",
    "kaynak": "tff"
   },
   {
@@ -5269,215 +5873,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.111Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124ankarabüyükşehirbelediyesifomgetgala",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Ankara Büyükşehir Belediyesi Fomget",
-   "deplasman": "Galatasaray",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.801Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124trabzonsporhakkarigücüspor",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Trabzonspor",
-   "deplasman": "Hakkarigücü Spor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.801Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124yüksekovasafimclbentonitünyekadın",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Yüksekova",
-   "deplasman": "Safi Mcl Bentonit Ünye Kadın",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.801Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124beşiktaşhaymana",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Beşiktaş",
-   "deplasman": "Haymana",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.802Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124şilebilgidoğasportifyatırımhizmetler",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Şile Bilgidoğa Sportif Yatırım Hizmetleri",
-   "deplasman": "Fenerbahçe Arsavev Kadın Futbol Takımı",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.802Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124antalyasporkadıngiresunsanayispor",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Antalyaspor Kadın",
-   "deplasman": "Giresun Sanayispor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.802Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124amedsportiffaaliyetlerkarademirgrupk",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Amed Sportif Faaliyetler",
-   "deplasman": "Karademir Grup Kayseri Kadın",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.803Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:KSL:20270124sultanbeyligücübakırköykadınfutbol",
-   "brans": "futbol",
-   "lig": "Kadın Futbol Süper Ligi",
-   "ligId": "1000",
-   "sezon": "",
-   "hafta": "18. Hafta",
-   "baslangicUtc": "2027-01-24T10:00:00.000Z",
-   "evSahibi": "Sultanbeyli Gücü",
-   "deplasman": "Bakırköy Kadın Futbol",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [],
-   "kanalKaynak": "",
-   "kanalGuven": 0,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:56:05.803Z",
+   "guncellendi": "2026-12-27T22:47:01.129Z",
    "kaynak": "tff"
   },
   {
@@ -5505,7 +5901,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.111Z",
+   "guncellendi": "2026-12-27T22:47:01.130Z",
    "kaynak": "tff"
   },
   {
@@ -5533,7 +5929,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.112Z",
+   "guncellendi": "2026-12-27T22:47:01.130Z",
    "kaynak": "tff"
   },
   {
@@ -5561,7 +5957,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.112Z",
+   "guncellendi": "2026-12-27T22:47:01.130Z",
    "kaynak": "tff"
   },
   {
@@ -5589,7 +5985,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.112Z",
+   "guncellendi": "2026-12-27T22:47:01.131Z",
    "kaynak": "tff"
   },
   {
@@ -5617,259 +6013,7 @@
    "dijitalYayin": false,
    "kadroHazir": false,
    "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.113Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270129amedsportiffaaliyetlerkocaelispor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-29T17:00:00.000Z",
-   "evSahibi": "Amed Sportif Faaliyetler",
-   "deplasman": "Kocaelispor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.698Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270130kasımpaşaçorum",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-30T10:30:00.000Z",
-   "evSahibi": "Kasımpaşa",
-   "deplasman": "Çorum",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.698Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270130gençlerbirliğigöztepe",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-30T13:00:00.000Z",
-   "evSahibi": "Gençlerbirliği",
-   "deplasman": "Göztepe",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.698Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270130başakşehirtrabzonspor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-30T16:00:00.000Z",
-   "evSahibi": "Başakşehir",
-   "deplasman": "Trabzonspor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.699Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270131gaziantepeyüpspor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-31T10:30:00.000Z",
-   "evSahibi": "Gaziantep",
-   "deplasman": "Eyüpspor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.699Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270131samsunsporrizespor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-31T13:00:00.000Z",
-   "evSahibi": "Samsunspor",
-   "deplasman": "Rizespor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.699Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270131konyasporfenerbahçe",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-31T13:00:00.000Z",
-   "evSahibi": "Konyaspor",
-   "deplasman": "Fenerbahçe",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.699Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270131galatasarayerzurumspor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-01-31T16:00:00.000Z",
-   "evSahibi": "Galatasaray",
-   "deplasman": "Erzurumspor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.700Z",
-   "kaynak": "tff"
-  },
-  {
-   "id": "futbol:tff:SL:20270201beşiktaşalanyaspor",
-   "brans": "futbol",
-   "lig": "Süper Lig",
-   "ligId": "198",
-   "sezon": "2026-2027",
-   "hafta": "19. Hafta",
-   "baslangicUtc": "2027-02-01T17:00:00.000Z",
-   "evSahibi": "Beşiktaş",
-   "deplasman": "Alanyaspor",
-   "mekan": "",
-   "sehir": "",
-   "hakem": "",
-   "durum": "bekliyor",
-   "skorEv": null,
-   "skorDep": null,
-   "kanallar": [
-    "beIN Sports"
-   ],
-   "kanalKaynak": "kural",
-   "kanalGuven": 50,
-   "kanalDogrulayan": 0,
-   "dijitalYayin": false,
-   "kadroHazir": false,
-   "kadrolar": null,
-   "guncellendi": "2026-12-27T18:55:50.700Z",
+   "guncellendi": "2026-12-27T22:47:01.131Z",
    "kaynak": "tff"
   }
  ]
