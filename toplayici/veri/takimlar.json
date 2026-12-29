@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-28T21:06:05.696Z",
+ "guncellendi": "2026-12-29T03:39:34.724Z",
  "surum": 1,
  "bransSayisi": 3,
  "takimSayisi": 311,
@@ -3220,24 +3220,6 @@
     "futbol:971-01"
    ]
   },
-  "artidegervanspor": {
-   "ad": "Artı Değer Van Spor",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:142"
-   ]
-  },
-  "karademirgrupkayserikadin": {
-   "ad": "Karademir Grup Kayseri Kadın",
-   "branslar": [
-    "futbol"
-   ],
-   "ligler": [
-    "futbol:1000"
-   ]
-  },
   "1954hendek": {
    "ad": "1954 Hendek",
    "branslar": [
@@ -3629,6 +3611,24 @@
    ],
    "ligler": [
     "hentbol:diger"
+   ]
+  },
+  "karademirgrupkayserikadin": {
+   "ad": "Karademir Grup Kayseri Kadın",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:1000"
+   ]
+  },
+  "artidegervanspor": {
+   "ad": "Artı Değer Van Spor",
+   "branslar": [
+    "futbol"
+   ],
+   "ligler": [
+    "futbol:142"
    ]
   }
  }
