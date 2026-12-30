@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-30T07:26:49.151Z",
- "adet": 1214,
+ "guncellendi": "2026-12-30T15:32:05.633Z",
+ "adet": 1211,
  "rapor": {
   "digiturk": {
    "durum": "bos",
@@ -9,7 +9,7 @@
   },
   "tvplus": {
    "durum": "tamam",
-   "adet": 1214,
+   "adet": 1211,
    "ornek": {
     "kanal": "A SPOR HD",
     "baslik": "Transfer Raporu",
@@ -1712,6 +1712,20 @@
   {
    "kanal": "S SPORT",
    "dijital": false,
+   "baslik": "Cleveland - Houston",
+   "baslangicUtc": "2027-01-04T00:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": [
+    "Cleveland",
+    "Houston"
+   ],
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "S SPORT",
+   "dijital": false,
    "baslik": "NBA Özetler",
    "baslangicUtc": "2027-01-05T11:30:00.000Z",
    "sureDk": null,
@@ -1943,10 +1957,10 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "Euroleague Özetler",
+   "baslik": "Onsuz Asla",
    "baslangicUtc": "2026-12-30T16:30:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
+   "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -1954,10 +1968,10 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "UEFA Şampiyonlar Ligi En Güzel Goller",
+   "baslik": "Euroleague Özetler",
    "baslangicUtc": "2026-12-30T16:45:00.000Z",
    "sureDk": null,
-   "tur": "belirsiz",
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -2166,8 +2180,19 @@
   {
    "kanal": "TRT SPOR HD",
    "dijital": false,
-   "baslik": "UEFA Şampiyonlar Ligi En Güzel Goller",
+   "baslik": "Basketbol Ligler ve Milli Takım 2026 Derleme",
    "baslangicUtc": "2026-12-31T10:50:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "TRT SPOR HD",
+   "dijital": false,
+   "baslik": "Voleybol Kadın Ligler ve Milli Takım Derleme",
+   "baslangicUtc": "2026-12-31T10:55:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6353,17 +6378,6 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "FEI Ride Series",
-   "baslangicUtc": "2026-12-30T09:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
    "baslik": "Mobil 1 Grid",
    "baslangicUtc": "2026-12-30T10:00:00.000Z",
    "sureDk": null,
@@ -6386,7 +6400,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Euro",
+   "baslik": "EHF Şampiyonlar Ligi",
    "baslangicUtc": "2026-12-30T12:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6397,10 +6411,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Kadınlar Voleybol Ligi",
+   "baslik": "Champions Chess Tour",
    "baslangicUtc": "2026-12-30T14:00:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
+   "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6408,10 +6422,21 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Euro",
-   "baslangicUtc": "2026-12-30T16:00:00.000Z",
+   "baslik": "FEI Ride Series",
+   "baslangicUtc": "2026-12-30T15:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "İtalya Basketbol Ligi",
+   "baslangicUtc": "2026-12-30T16:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6430,8 +6455,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Euro",
-   "baslangicUtc": "2026-12-30T19:00:00.000Z",
+   "baslik": "EHF Şampiyonlar Ligi",
+   "baslangicUtc": "2026-12-30T20:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6441,18 +6466,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
-   "baslangicUtc": "2026-12-30T21:00:00.000Z",
-   "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
+   "baslik": "İtalya Erkekler Voleybol Ligi",
    "baslangicUtc": "2026-12-31T03:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
@@ -6463,7 +6477,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Auto Life",
+   "baslik": "Reaction Sports",
    "baslangicUtc": "2026-12-31T05:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
@@ -6474,20 +6488,9 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Dinamik Sabahlar",
+   "baslik": "Sabah Programları",
    "baslangicUtc": "2026-12-31T06:00:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Taha Erpulat İle Pilates",
-   "baslangicUtc": "2026-12-31T06:20:00.000Z",
-   "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
@@ -6496,62 +6499,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Yoga",
-   "baslangicUtc": "2026-12-31T07:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Dinamik Sabahlar",
-   "baslangicUtc": "2026-12-31T07:45:00.000Z",
-   "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Taha Erpulat İle Pilates",
-   "baslangicUtc": "2026-12-31T08:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Spor ve Çocuk",
-   "baslangicUtc": "2026-12-31T08:15:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Yoga",
-   "baslangicUtc": "2026-12-31T08:30:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "EHF Euro",
+   "baslik": "Euroformula Open",
    "baslangicUtc": "2026-12-31T09:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6562,7 +6510,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Brand & Sport Summit",
+   "baslik": "Sports Max",
    "baslangicUtc": "2026-12-31T11:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6584,19 +6532,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Euro",
+   "baslik": "Reaction Sports",
    "baslangicUtc": "2026-12-31T14:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "İtalya Erkekler Voleybol Ligi",
-   "baslangicUtc": "2026-12-31T16:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -6606,19 +6543,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Brand & Sport Summit",
-   "baslangicUtc": "2026-12-31T18:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "EHF Euro",
-   "baslangicUtc": "2026-12-31T18:45:00.000Z",
+   "baslik": "EHF Şampiyonlar Ligi",
+   "baslangicUtc": "2026-12-31T15:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6629,18 +6555,7 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "FEI Ride Series",
-   "baslangicUtc": "2026-12-31T20:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Brand & Sport Summit",
-   "baslangicUtc": "2026-12-31T21:00:00.000Z",
+   "baslangicUtc": "2026-12-31T17:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6651,9 +6566,31 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "İtalya Kadınlar Voleybol Ligi",
-   "baslangicUtc": "2027-01-01T03:00:00.000Z",
+   "baslangicUtc": "2026-12-31T18:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "U18 Buz Hokeyi",
+   "baslangicUtc": "2026-12-31T20:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "EHF Şampiyonlar Ligi",
+   "baslangicUtc": "2027-01-01T03:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6672,20 +6609,9 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Dinamik Sabahlar",
+   "baslik": "Sabah Programları",
    "baslangicUtc": "2027-01-01T06:00:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Taha Erpulat İle Pilates",
-   "baslangicUtc": "2027-01-01T06:20:00.000Z",
-   "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
@@ -6694,52 +6620,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Yoga",
-   "baslangicUtc": "2027-01-01T07:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Dinamik Sabahlar",
-   "baslangicUtc": "2027-01-01T07:45:00.000Z",
-   "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Taha Erpulat İle Pilates",
-   "baslangicUtc": "2027-01-01T08:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Spor ve Çocuk",
-   "baslangicUtc": "2027-01-01T08:15:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Yoga",
-   "baslangicUtc": "2027-01-01T08:30:00.000Z",
+   "baslik": "Sports Max",
+   "baslangicUtc": "2027-01-01T09:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6750,7 +6632,7 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "İtalya Kadınlar Voleybol Ligi",
-   "baslangicUtc": "2027-01-01T09:00:00.000Z",
+   "baslangicUtc": "2027-01-01T10:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -6760,10 +6642,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Brand & Sport Summit",
-   "baslangicUtc": "2027-01-01T11:00:00.000Z",
+   "baslik": "Reaction Sports",
+   "baslangicUtc": "2027-01-01T12:00:00.000Z",
    "sureDk": null,
-   "tur": "belirsiz",
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6771,8 +6653,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Euro",
-   "baslangicUtc": "2027-01-01T12:00:00.000Z",
+   "baslik": "EHF Şampiyonlar Ligi",
+   "baslangicUtc": "2027-01-01T13:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -6783,7 +6665,7 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "İtalya Basketbol Ligi",
-   "baslangicUtc": "2027-01-01T14:00:00.000Z",
+   "baslangicUtc": "2027-01-01T15:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -6793,18 +6675,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Euroformula Open",
-   "baslangicUtc": "2027-01-01T16:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "EHF Euro",
+   "baslik": "Freeride Dünya Turu: Fieberbrunn",
    "baslangicUtc": "2027-01-01T17:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6815,8 +6686,19 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
+   "baslik": "Euroformula Open",
    "baslangicUtc": "2027-01-01T19:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "İtalya Erkekler Voleybol Ligi",
+   "baslangicUtc": "2027-01-01T21:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -6826,21 +6708,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Brand & Sport Summit",
-   "baslangicUtc": "2027-01-01T21:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
+   "baslik": "İtalya Kadınlar Voleybol Ligi",
    "baslangicUtc": "2027-01-02T03:00:00.000Z",
    "sureDk": null,
-   "tur": "belirsiz",
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6881,7 +6752,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
+   "baslik": "Sports Max",
    "baslangicUtc": "2027-01-02T10:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6892,10 +6763,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "FEİ Ride Binicilik Şampiyonası",
-   "baslangicUtc": "2027-01-02T12:00:00.000Z",
+   "baslik": "İtalya Basketbol Ligi",
+   "baslangicUtc": "2027-01-02T11:00:00.000Z",
    "sureDk": null,
-   "tur": "belirsiz",
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -6903,7 +6774,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
+   "baslik": "Champions Chess Tour",
    "baslangicUtc": "2027-01-02T13:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6914,7 +6785,18 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Kadınlar Voleybol Ligi",
+   "baslik": "Reaction Sports",
+   "baslangicUtc": "2027-01-02T14:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "İtalya Erkekler Voleybol Ligi",
    "baslangicUtc": "2027-01-02T15:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
@@ -6925,7 +6807,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
+   "baslik": "EHF Şampiyonlar Ligi",
    "baslangicUtc": "2027-01-02T17:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6936,7 +6818,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Euroformula Open",
+   "baslik": "U18 Buz Hokeyi",
    "baslangicUtc": "2027-01-02T19:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6947,18 +6829,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Erkekler Voleybol Ligi",
-   "baslangicUtc": "2027-01-02T21:00:00.000Z",
-   "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
+   "baslik": "İtalya Basketbol Ligi",
    "baslangicUtc": "2027-01-03T03:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -6969,7 +6840,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "FEİ Ride Binicilik Şampiyonası",
+   "baslik": "Sports Max",
    "baslangicUtc": "2027-01-03T05:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -7013,7 +6884,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Sports Max",
+   "baslik": "Freeride Dünya Turu: Fieberbrunn",
    "baslangicUtc": "2027-01-03T12:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -7025,7 +6896,18 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "İtalya Kadınlar Voleybol Ligi",
-   "baslangicUtc": "2027-01-03T13:00:00.000Z",
+   "baslangicUtc": "2027-01-03T14:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Reaction Sports",
+   "baslangicUtc": "2027-01-03T16:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -7036,7 +6918,7 @@
    "kanal": "SPORTS TV HD",
    "dijital": false,
    "baslik": "İtalya Basketbol Ligi",
-   "baslangicUtc": "2027-01-03T15:00:00.000Z",
+   "baslangicUtc": "2027-01-03T17:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
    "macDisi": false,
@@ -7046,18 +6928,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Euroformula Open",
-   "baslangicUtc": "2027-01-03T17:00:00.000Z",
-   "sureDk": null,
-   "tur": "belirsiz",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "Freeride Dünya Turu: Fieberbrunn",
+   "baslik": "EHF Şampiyonlar Ligi",
    "baslangicUtc": "2027-01-03T19:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -7068,7 +6939,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
+   "baslik": "Euroformula Open",
    "baslangicUtc": "2027-01-03T21:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -7079,7 +6950,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Erkekler Voleybol Ligi",
+   "baslik": "İtalya Kadınlar Voleybol Ligi",
    "baslangicUtc": "2027-01-04T03:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
@@ -7112,8 +6983,19 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
+   "baslik": "Reaction Sports",
    "baslangicUtc": "2027-01-04T09:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "EHF Şampiyonlar Ligi",
+   "baslangicUtc": "2027-01-04T10:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -7123,21 +7005,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Reaction Sports",
-   "baslangicUtc": "2027-01-04T11:00:00.000Z",
-   "sureDk": null,
-   "tur": "tekrar",
-   "macDisi": false,
-   "takimlar": null,
-   "kaynak": "tvplus"
-  },
-  {
-   "kanal": "SPORTS TV HD",
-   "dijital": false,
-   "baslik": "İtalya Erkekler Voleybol Ligi",
+   "baslik": "Freeride Dünya Turu: Fieberbrunn",
    "baslangicUtc": "2027-01-04T12:00:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
+   "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -7145,7 +7016,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Sports Max",
+   "baslik": "Euroformula Open",
    "baslangicUtc": "2027-01-04T14:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
@@ -7156,10 +7027,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "EHF Şampiyonlar Ligi",
-   "baslangicUtc": "2027-01-04T15:00:00.000Z",
+   "baslik": "Reaction Sports",
+   "baslangicUtc": "2027-01-04T16:00:00.000Z",
    "sureDk": null,
-   "tur": "belirsiz",
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -7167,7 +7038,7 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "Reaction Sports",
+   "baslik": "İtalya Erkekler Voleybol Ligi",
    "baslangicUtc": "2027-01-04T17:00:00.000Z",
    "sureDk": null,
    "tur": "tekrar",
@@ -7178,10 +7049,10 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "İtalya Basketbol Ligi",
-   "baslangicUtc": "2027-01-04T18:00:00.000Z",
+   "baslik": "U18 Buz Hokeyi",
+   "baslangicUtc": "2027-01-04T19:00:00.000Z",
    "sureDk": null,
-   "tur": "tekrar",
+   "tur": "belirsiz",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -7189,8 +7060,8 @@
   {
    "kanal": "SPORTS TV HD",
    "dijital": false,
-   "baslik": "U18 Buz Hokeyi",
-   "baslangicUtc": "2027-01-04T20:00:00.000Z",
+   "baslik": "Champions Chess Tour",
+   "baslangicUtc": "2027-01-04T21:00:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
@@ -7435,6 +7306,105 @@
    "baslangicUtc": "2027-01-06T06:45:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Dinamik Sabahlar",
+   "baslangicUtc": "2027-01-06T07:45:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Taha Erpulat İle Pilates",
+   "baslangicUtc": "2027-01-06T08:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Spor ve Çocuk",
+   "baslangicUtc": "2027-01-06T08:15:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Yoga",
+   "baslangicUtc": "2027-01-06T08:30:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "FEI Ride Series",
+   "baslangicUtc": "2027-01-06T09:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Mobil 1 Grid",
+   "baslangicUtc": "2027-01-06T10:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "Reaction Sports",
+   "baslangicUtc": "2027-01-06T11:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "EHF Euro",
+   "baslangicUtc": "2027-01-06T12:00:00.000Z",
+   "sureDk": null,
+   "tur": "belirsiz",
+   "macDisi": false,
+   "takimlar": null,
+   "kaynak": "tvplus"
+  },
+  {
+   "kanal": "SPORTS TV HD",
+   "dijital": false,
+   "baslik": "İtalya Kadınlar Voleybol Ligi",
+   "baslangicUtc": "2027-01-06T14:00:00.000Z",
+   "sureDk": null,
+   "tur": "tekrar",
    "macDisi": false,
    "takimlar": null,
    "kaynak": "tvplus"
@@ -8515,14 +8485,14 @@
   {
    "kanal": "TRT SPOR YILDIZ",
    "dijital": false,
-   "baslik": "Brezilya - Türkiye",
+   "baslik": "Türkiye - Brezilya",
    "baslangicUtc": "2026-12-31T10:45:00.000Z",
    "sureDk": null,
    "tur": "belirsiz",
    "macDisi": false,
    "takimlar": [
-    "Brezilya",
-    "Türkiye"
+    "Türkiye",
+    "Brezilya"
    ],
    "kaynak": "tvplus"
   },
