@@ -1,8 +1,8 @@
 {
- "guncellendi": "2027-01-01T19:07:00.185Z",
+ "guncellendi": "2027-01-02T00:47:51.642Z",
  "surum": 1,
  "bransSayisi": 3,
- "takimSayisi": 311,
+ "takimSayisi": 312,
  "branslar": [
   {
    "k": "basketbol",
@@ -401,6 +401,7 @@
       "bursabuyuksehirbelediyesi",
       "catalcabelediye",
       "cizreyildizlar",
+      "defne",
       "diyarbakirbsb",
       "docotttonmarasgucu",
       "eskisehirhentbolperileri",
@@ -3606,6 +3607,15 @@
   },
   "kastamonudsi": {
    "ad": "Kastamonu Dsi",
+   "branslar": [
+    "hentbol"
+   ],
+   "ligler": [
+    "hentbol:diger"
+   ]
+  },
+  "defne": {
+   "ad": "Defne",
    "branslar": [
     "hentbol"
    ],
